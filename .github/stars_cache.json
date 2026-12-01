@@ -3,7 +3,7 @@
     "description": "Simple OSINT script to find Instagram profiles by name and e-mail/phone ",
     "isArchived": false,
     "pushedAt": "2024-08-17T18:35:46Z",
-    "stargazerCount": 3127,
+    "stargazerCount": 3202,
     "status": "💤",
     "url": "https://github.com/0x0be/yesitsme"
   },
@@ -11,7 +11,7 @@
     "description": "Cross-platform GUI written in Rust using ADB to debloat non-rooted android devices. Improve your privacy, the security and battery life of your device.",
     "isArchived": false,
     "pushedAt": "2024-08-02T16:16:12Z",
-    "stargazerCount": 20434,
+    "stargazerCount": 20512,
     "status": "💤",
     "url": "https://github.com/0x192/universal-android-debloater"
   },
@@ -19,55 +19,55 @@
     "description": "ChatGPT DAN, Jailbreaks prompt",
     "isArchived": false,
     "pushedAt": "2026-11-09T03:54:41Z",
-    "stargazerCount": 13249,
-    "status": "🔥",
+    "stargazerCount": 13461,
+    "status": "",
     "url": "https://github.com/0xk1h0/ChatGPT_DAN"
   },
   "2ec0b4/kaamelott-soundboard": {
     "description": "Ou : chante Sloubi. Nous, on va faire que la soundboard de Kaamelott.",
     "isArchived": false,
     "pushedAt": "2023-10-30T07:29:49Z",
-    "stargazerCount": 438,
+    "stargazerCount": 437,
     "status": "💤",
     "url": "https://github.com/2ec0b4/kaamelott-soundboard"
   },
   "9001/copyparty": {
     "description": "Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file",
     "isArchived": false,
-    "pushedAt": "2026-10-21T05:09:01Z",
-    "stargazerCount": 47364,
-    "status": "",
+    "pushedAt": "2026-11-29T20:04:43Z",
+    "stargazerCount": 47514,
+    "status": "🔥",
     "url": "https://github.com/9001/copyparty"
   },
   "AbdurazaaqMohammed/AntiSplit-M": {
     "description": "App to AntiSplit (merge) split APKs (APKS/XAPK/APKM) to regular .APK file on Android",
     "isArchived": false,
-    "pushedAt": "2026-11-10T16:08:29Z",
-    "stargazerCount": 4974,
-    "status": "🔥",
+    "pushedAt": "2026-11-21T22:31:09Z",
+    "stargazerCount": 5018,
+    "status": "",
     "url": "https://github.com/AbdurazaaqMohammed/AntiSplit-M"
   },
   "AlexxIT/go2rtc": {
     "description": "Ultimate camera streaming application",
     "isArchived": false,
-    "pushedAt": "2026-11-05T10:27:17Z",
-    "stargazerCount": 14654,
-    "status": "",
+    "pushedAt": "2026-12-01T12:55:50Z",
+    "stargazerCount": 14775,
+    "status": "🔥",
     "url": "https://github.com/AlexxIT/go2rtc"
   },
   "AlynxZhou/gnome-shell-extension-inotch": {
     "description": "Add a useless notch to your screen.",
     "isArchived": false,
     "pushedAt": "2024-03-21T09:37:39Z",
-    "stargazerCount": 923,
+    "stargazerCount": 921,
     "status": "💤",
     "url": "https://github.com/AlynxZhou/gnome-shell-extension-inotch"
   },
   "AnalogJ/scrutiny": {
     "description": "Hard Drive S.M.A.R.T Monitoring, Historical Trends & Real World Failure Thresholds",
     "isArchived": false,
-    "pushedAt": "2026-11-04T23:21:33Z",
-    "stargazerCount": 8432,
+    "pushedAt": "2026-11-23T04:39:30Z",
+    "stargazerCount": 8485,
     "status": "",
     "url": "https://github.com/AnalogJ/scrutiny"
   },
@@ -75,23 +75,23 @@
     "description": "The comprehensive guide for online anonymity and OpSec.",
     "isArchived": false,
     "pushedAt": "2026-11-06T22:50:45Z",
-    "stargazerCount": 900,
+    "stargazerCount": 908,
     "status": "",
     "url": "https://github.com/Anon-Planet/thgtoa"
   },
   "AprilNEA/OpenLogi": {
     "description": "⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:23:26Z",
-    "stargazerCount": 25714,
+    "pushedAt": "2026-12-01T05:34:10Z",
+    "stargazerCount": 26403,
     "status": "🔥",
     "url": "https://github.com/AprilNEA/OpenLogi"
   },
   "Arcticons-Team/Arcticons": {
     "description": "A monotone line-based icon pack for android",
     "isArchived": false,
-    "pushedAt": "2026-11-15T00:11:40Z",
-    "stargazerCount": 1624,
+    "pushedAt": "2026-12-01T09:20:48Z",
+    "stargazerCount": 1650,
     "status": "🔥",
     "url": "https://github.com/Arcticons-Team/Arcticons"
   },
@@ -99,7 +99,7 @@
     "description": "Automated face extraction, resizing and alignment suitable to make a selfie timelapse video.",
     "isArchived": false,
     "pushedAt": "2026-07-08T18:04:43Z",
-    "stargazerCount": 833,
+    "stargazerCount": 838,
     "status": "",
     "url": "https://github.com/ArnaudCrl/immich-automated-selfie-timelapse"
   },
@@ -107,7 +107,7 @@
     "description": "Altis Life RPG mission framework for Arma 3 originally made by @TAWTonic.",
     "isArchived": false,
     "pushedAt": "2024-02-11T18:58:58Z",
-    "stargazerCount": 256,
+    "stargazerCount": 257,
     "status": "💤",
     "url": "https://github.com/AsYetUntitled/Framework"
   },
@@ -123,7 +123,7 @@
     "description": "An all-in-one hacking tool to remotely take over Android devices.",
     "isArchived": false,
     "pushedAt": "2026-10-19T05:34:09Z",
-    "stargazerCount": 6456,
+    "stargazerCount": 6521,
     "status": "",
     "url": "https://github.com/AzeemIdrisi/PhoneSploit-Pro"
   },
@@ -131,7 +131,7 @@
     "description": "Remove large amounts of unwanted applications quickly.",
     "isArchived": false,
     "pushedAt": "2026-09-07T23:26:21Z",
-    "stargazerCount": 22487,
+    "stargazerCount": 22876,
     "status": "",
     "url": "https://github.com/BCUninstaller/Bulk-Crap-Uninstaller"
   },
@@ -139,7 +139,7 @@
     "description": "Pixelify GPhotos",
     "isArchived": false,
     "pushedAt": "2024-11-19T13:42:29Z",
-    "stargazerCount": 1632,
+    "stargazerCount": 1628,
     "status": "💤",
     "url": "https://github.com/BaltiApps/Pixelify-Google-Photos"
   },
@@ -147,39 +147,39 @@
     "description": "Print-friendly, minimalist CV page",
     "isArchived": false,
     "pushedAt": "2026-10-28T19:36:42Z",
-    "stargazerCount": 9677,
+    "stargazerCount": 9682,
     "status": "",
     "url": "https://github.com/BartoszJarocki/cv"
   },
   "BlueMap-Minecraft/BlueMap": {
     "description": "A Minecraft mapping tool that creates 3D models of your Minecraft worlds and displays them in a web viewer.",
     "isArchived": false,
-    "pushedAt": "2026-11-09T10:09:23Z",
-    "stargazerCount": 2859,
+    "pushedAt": "2026-11-30T10:07:15Z",
+    "stargazerCount": 2875,
     "status": "🔥",
     "url": "https://github.com/BlueMap-Minecraft/BlueMap"
   },
   "BohemiaInteractive/DayZ-Central-Economy": {
     "description": "DayZ Central Economy configuration",
     "isArchived": false,
-    "pushedAt": "2026-10-19T13:26:41Z",
-    "stargazerCount": 426,
-    "status": "",
+    "pushedAt": "2026-11-30T11:44:26Z",
+    "stargazerCount": 427,
+    "status": "🔥",
     "url": "https://github.com/BohemiaInteractive/DayZ-Central-Economy"
   },
   "C-Duv/freemobile-smsapi-client": {
     "description": "API client for the Free Mobile SMS notification service",
     "isArchived": false,
     "pushedAt": "2021-11-21T21:47:07Z",
-    "stargazerCount": 58,
+    "stargazerCount": 59,
     "status": "💤",
     "url": "https://github.com/C-Duv/freemobile-smsapi-client"
   },
   "CISOfy/lynis": {
     "description": "Lynis - Security auditing tool for Linux, macOS, and UNIX-based systems. Assists with compliance testing (HIPAA/ISO27001/PCI DSS) and system hardening. Agentless, and installation optional.",
     "isArchived": false,
-    "pushedAt": "2026-09-16T21:41:02Z",
-    "stargazerCount": 16687,
+    "pushedAt": "2026-11-20T23:35:47Z",
+    "stargazerCount": 16864,
     "status": "",
     "url": "https://github.com/CISOfy/lynis"
   },
@@ -187,39 +187,39 @@
     "description": "The final form, the true evolution of the chromic theme saga!",
     "isArchived": false,
     "pushedAt": "2026-10-02T19:40:18Z",
-    "stargazerCount": 1003,
+    "stargazerCount": 1008,
     "status": "",
     "url": "https://github.com/CTalvio/Ultrachromic"
   },
   "Chleba/netscanner": {
     "description": "Terminal Network scanner & diagnostic tool with modern TUI",
     "isArchived": false,
-    "pushedAt": "2026-07-06T16:38:09Z",
-    "stargazerCount": 1902,
-    "status": "",
+    "pushedAt": "2026-12-01T10:56:52Z",
+    "stargazerCount": 1911,
+    "status": "🔥",
     "url": "https://github.com/Chleba/netscanner"
   },
   "ChristopheJacquet/PiFmRds": {
     "description": "FM-RDS transmitter using the Raspberry Pi's PWM",
     "isArchived": false,
     "pushedAt": "2026-02-01T10:52:49Z",
-    "stargazerCount": 1596,
+    "stargazerCount": 1599,
     "status": "",
     "url": "https://github.com/ChristopheJacquet/PiFmRds"
   },
   "ClearURLs/Addon": {
     "description": "ClearURLs is an add-on based on the new WebExtensions technology and will automatically remove tracking elements from URLs to help protect your privacy.",
     "isArchived": false,
-    "pushedAt": "2025-07-27T12:54:30Z",
-    "stargazerCount": 5136,
-    "status": "💤",
+    "pushedAt": "2026-11-21T16:37:29Z",
+    "stargazerCount": 5156,
+    "status": "",
     "url": "https://github.com/ClearURLs/Addon"
   },
   "CodeWithCJ/SparkyFitness": {
     "description": "SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:04:15Z",
-    "stargazerCount": 6791,
+    "pushedAt": "2026-12-01T10:11:56Z",
+    "stargazerCount": 6907,
     "status": "🔥",
     "url": "https://github.com/CodeWithCJ/SparkyFitness"
   },
@@ -235,7 +235,7 @@
     "description": "SilentPatch for GTA III, Vice City, and San Andreas",
     "isArchived": false,
     "pushedAt": "2026-09-01T17:28:37Z",
-    "stargazerCount": 1252,
+    "stargazerCount": 1286,
     "status": "",
     "url": "https://github.com/CookiePLMonster/SilentPatch"
   },
@@ -243,7 +243,7 @@
     "description": "Jellystat is a free and open source Statistics App for Jellyfin",
     "isArchived": false,
     "pushedAt": "2026-09-26T19:26:58Z",
-    "stargazerCount": 2515,
+    "stargazerCount": 2524,
     "status": "",
     "url": "https://github.com/CyferShepard/Jellystat"
   },
@@ -251,7 +251,7 @@
     "description": "The Nintendo 64 Emulator itself",
     "isArchived": false,
     "pushedAt": "2026-10-18T15:19:35Z",
-    "stargazerCount": 691,
+    "stargazerCount": 694,
     "status": "",
     "url": "https://github.com/DaedalusX64/daedalus"
   },
@@ -259,7 +259,7 @@
     "description": "Osintgram is a OSINT tool on Instagram. It offers an interactive shell to perform analysis on Instagram account of any users by its nickname",
     "isArchived": false,
     "pushedAt": "2026-10-30T21:24:23Z",
-    "stargazerCount": 15632,
+    "stargazerCount": 15987,
     "status": "",
     "url": "https://github.com/Datalux/Osintgram"
   },
@@ -267,31 +267,31 @@
     "description": "BOTW Save Manager for Switch and Wii U",
     "isArchived": false,
     "pushedAt": "2026-11-02T01:51:27Z",
-    "stargazerCount": 430,
+    "stargazerCount": 431,
     "status": "",
     "url": "https://github.com/DeltaJordan/BotW-Save-Manager"
   },
   "Devolutions/UniGetUI": {
     "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
     "isArchived": false,
-    "pushedAt": "2026-11-13T20:08:52Z",
-    "stargazerCount": 27039,
+    "pushedAt": "2026-11-30T16:47:44Z",
+    "stargazerCount": 27375,
     "status": "🔥",
     "url": "https://github.com/Devolutions/UniGetUI"
   },
   "DietrichGebert/ponytail": {
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "isArchived": false,
-    "pushedAt": "2026-10-29T11:59:31Z",
-    "stargazerCount": 190985,
+    "pushedAt": "2026-11-22T02:31:58Z",
+    "stargazerCount": 202627,
     "status": "",
     "url": "https://github.com/DietrichGebert/ponytail"
   },
   "Dokploy/dokploy": {
     "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
     "isArchived": false,
-    "pushedAt": "2026-11-13T18:39:09Z",
-    "stargazerCount": 38512,
+    "pushedAt": "2026-12-01T12:21:01Z",
+    "stargazerCount": 38811,
     "status": "🔥",
     "url": "https://github.com/Dokploy/dokploy"
   },
@@ -307,7 +307,7 @@
     "description": ":snowflake: Dark Gtk3.20+ theme created using the awesome Nord color pallete.",
     "isArchived": false,
     "pushedAt": "2026-07-23T19:51:22Z",
-    "stargazerCount": 2746,
+    "stargazerCount": 2751,
     "status": "",
     "url": "https://github.com/EliverLara/Nordic"
   },
@@ -323,7 +323,7 @@
     "description": "",
     "isArchived": false,
     "pushedAt": "2025-02-15T03:26:03Z",
-    "stargazerCount": 249,
+    "stargazerCount": 251,
     "status": "💤",
     "url": "https://github.com/EliverLara/Sweet-folders"
   },
@@ -331,15 +331,15 @@
     "description": "The ESP32-BlueJammer (Bluetooth jammer, BLE jammer, WiFi jammer, RC jammer) disrupts 2.4GHz communications. Using an ESP32 and nRF24 modules, it generates noise and unnecessary packets, causing interference between the devices communicating, making them unable to work as intended. Ideal for controlled disruption and security testing. ",
     "isArchived": false,
     "pushedAt": "2026-03-29T00:34:40Z",
-    "stargazerCount": 8913,
+    "stargazerCount": 9069,
     "status": "",
     "url": "https://github.com/EmenstaNougat/ESP32-BlueJammer"
   },
   "FEX-Emu/FEX": {
     "description": "A fast usermode x86 and x86-64 emulator for Arm64 Linux",
     "isArchived": false,
-    "pushedAt": "2026-11-14T02:22:12Z",
-    "stargazerCount": 8414,
+    "pushedAt": "2026-11-30T23:59:56Z",
+    "stargazerCount": 8472,
     "status": "🔥",
     "url": "https://github.com/FEX-Emu/FEX"
   },
@@ -354,56 +354,56 @@
   "Freika/dawarich": {
     "description": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
     "isArchived": false,
-    "pushedAt": "2026-11-15T00:47:17Z",
-    "stargazerCount": 10958,
+    "pushedAt": "2026-11-30T14:26:17Z",
+    "stargazerCount": 11061,
     "status": "🔥",
     "url": "https://github.com/Freika/dawarich"
   },
   "FuzzyGrim/Yamtrack": {
     "description": "A self hosted media tracker.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T17:40:44Z",
-    "stargazerCount": 3831,
+    "pushedAt": "2026-12-01T01:04:29Z",
+    "stargazerCount": 3880,
     "status": "🔥",
     "url": "https://github.com/FuzzyGrim/Yamtrack"
   },
   "GameServerManagers/LinuxGSM": {
     "description": "The command-line tool for quick, simple deployment and management of Linux dedicated game servers.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T22:34:07Z",
-    "stargazerCount": 4920,
+    "pushedAt": "2026-11-24T23:10:50Z",
+    "stargazerCount": 4934,
     "status": "🔥",
     "url": "https://github.com/GameServerManagers/LinuxGSM"
   },
   "Gathin23/cleanyourtv": {
     "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T17:51:17Z",
-    "stargazerCount": 57921,
+    "pushedAt": "2026-12-01T10:39:26Z",
+    "stargazerCount": 62327,
     "status": "🔥",
     "url": "https://github.com/Gathin23/cleanyourtv"
   },
   "Genymobile/scrcpy": {
     "description": "Display and control your Android device",
     "isArchived": false,
-    "pushedAt": "2026-11-14T20:39:43Z",
-    "stargazerCount": 154843,
+    "pushedAt": "2026-11-30T22:17:06Z",
+    "stargazerCount": 156257,
     "status": "🔥",
     "url": "https://github.com/Genymobile/scrcpy"
   },
   "GoogleChrome/modern-web-guidance": {
     "description": "Keep your coding agent up to date with the latest web best practices",
     "isArchived": false,
-    "pushedAt": "2026-11-16T14:57:57Z",
-    "stargazerCount": 21013,
+    "pushedAt": "2026-11-30T14:54:53Z",
+    "stargazerCount": 28243,
     "status": "🔥",
     "url": "https://github.com/GoogleChrome/modern-web-guidance"
   },
   "Grokitach/Stalker_GAMMA": {
     "description": "S.T.A.L.K.E.R. G.A.M.M.A. modpack for Anomaly",
     "isArchived": false,
-    "pushedAt": "2026-11-14T08:35:16Z",
-    "stargazerCount": 1349,
+    "pushedAt": "2026-12-01T06:20:06Z",
+    "stargazerCount": 1359,
     "status": "🔥",
     "url": "https://github.com/Grokitach/Stalker_GAMMA"
   },
@@ -419,15 +419,15 @@
     "description": "Freebox OS Ultra Dashboard est une interface web moderne (React 19 + Express 5) pour piloter une Freebox : suivi temps réel du débit, statut de connexion, appareils connectés, Wi-Fi, VPN, téléchargements, fichiers, téléphonie, TV, machines virtuelles, contrôle parental et statistiques réseau avancées, le tout dans un dashboard unique.",
     "isArchived": false,
     "pushedAt": "2026-07-01T21:36:36Z",
-    "stargazerCount": 410,
+    "stargazerCount": 411,
     "status": "",
     "url": "https://github.com/HGHugo/FreeboxOS-Ultra-Dashboard"
   },
   "Harry-kp/vortix": {
-    "description": "VPN terminal UI (TUI) for WireGuard and OpenVPN with multi-tunnel control, real-time telemetry, and leak guarding.",
+    "description": "VPN terminal UI (TUI) for WireGuard and OpenVPN with multi-tunnel control, real-time telemetry, and a kill switch.",
     "isArchived": false,
-    "pushedAt": "2026-11-09T06:43:56Z",
-    "stargazerCount": 766,
+    "pushedAt": "2026-11-30T06:54:07Z",
+    "stargazerCount": 806,
     "status": "🔥",
     "url": "https://github.com/Harry-kp/vortix"
   },
@@ -435,7 +435,7 @@
     "description": "An easier way to update the firmware of your Raspberry Pi",
     "isArchived": false,
     "pushedAt": "2023-02-06T18:47:05Z",
-    "stargazerCount": 1935,
+    "stargazerCount": 1932,
     "status": "💤",
     "url": "https://github.com/Hexxeh/rpi-update"
   },
@@ -443,15 +443,15 @@
     "description": "",
     "isArchived": false,
     "pushedAt": "2026-09-07T14:50:45Z",
-    "stargazerCount": 3224,
+    "stargazerCount": 3233,
     "status": "",
     "url": "https://github.com/HiddenRamblings/TagMo"
   },
   "HyDE-Project/HyDE": {
     "description": "HyDE, your Development Environment 🖥️💻",
     "isArchived": false,
-    "pushedAt": "2026-11-14T05:48:07Z",
-    "stargazerCount": 9723,
+    "pushedAt": "2026-11-30T15:42:22Z",
+    "stargazerCount": 9758,
     "status": "🔥",
     "url": "https://github.com/HyDE-Project/HyDE"
   },
@@ -459,7 +459,7 @@
     "description": ":floppy_disk: A Node.js module that converts images to ASCII art.",
     "isArchived": false,
     "pushedAt": "2025-10-14T08:10:59Z",
-    "stargazerCount": 1665,
+    "stargazerCount": 1663,
     "status": "💤",
     "url": "https://github.com/IonicaBizau/image-to-ascii"
   },
@@ -475,15 +475,15 @@
     "description": "Snaz",
     "isArchived": false,
     "pushedAt": "2026-02-14T15:17:23Z",
-    "stargazerCount": 303,
+    "stargazerCount": 305,
     "status": "",
     "url": "https://github.com/JimmyAppelt/snaz"
   },
   "JustArchiNET/ArchiSteamFarm": {
     "description": "C# application with primary purpose of farming Steam cards from multiple accounts simultaneously.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:10:17Z",
-    "stargazerCount": 13814,
+    "pushedAt": "2026-12-01T03:11:15Z",
+    "stargazerCount": 13860,
     "status": "🔥",
     "url": "https://github.com/JustArchiNET/ArchiSteamFarm"
   },
@@ -491,7 +491,7 @@
     "description": "The Comprehensive Kerbal Archive Network",
     "isArchived": false,
     "pushedAt": "2026-10-01T15:20:31Z",
-    "stargazerCount": 2693,
+    "stargazerCount": 2705,
     "status": "",
     "url": "https://github.com/KSP-CKAN/CKAN"
   },
@@ -499,15 +499,15 @@
     "description": "Deathcounter and Soundboard, WPF app for setting up key shortcuts",
     "isArchived": false,
     "pushedAt": "2020-04-23T12:43:29Z",
-    "stargazerCount": 289,
+    "stargazerCount": 290,
     "status": "💤",
     "url": "https://github.com/Kalejin/DCSB"
   },
   "KeygraphHQ/shannon": {
     "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
     "isArchived": false,
-    "pushedAt": "2026-11-13T20:07:39Z",
-    "stargazerCount": 51901,
+    "pushedAt": "2026-11-25T20:51:49Z",
+    "stargazerCount": 52542,
     "status": "🔥",
     "url": "https://github.com/KeygraphHQ/shannon"
   },
@@ -515,7 +515,7 @@
     "description": "Series of modern looking themes for SDDM.",
     "isArchived": false,
     "pushedAt": "2026-09-18T17:26:03Z",
-    "stargazerCount": 3387,
+    "stargazerCount": 3425,
     "status": "",
     "url": "https://github.com/Keyitdev/sddm-astronaut-theme"
   },
@@ -546,16 +546,16 @@
   "Koenkk/zigbee2mqtt": {
     "description": "Zigbee 🐝 to MQTT bridge 🌉, get rid of your proprietary Zigbee bridges 🔨",
     "isArchived": false,
-    "pushedAt": "2026-11-13T14:31:13Z",
-    "stargazerCount": 15826,
+    "pushedAt": "2026-11-29T19:58:34Z",
+    "stargazerCount": 15860,
     "status": "🔥",
     "url": "https://github.com/Koenkk/zigbee2mqtt"
   },
   "LadybirdBrowser/ladybird": {
     "description": "Truly independent web browser",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:06:17Z",
-    "stargazerCount": 67131,
+    "pushedAt": "2026-12-01T12:52:37Z",
+    "stargazerCount": 70118,
     "status": "🔥",
     "url": "https://github.com/LadybirdBrowser/ladybird"
   },
@@ -563,8 +563,8 @@
     "description": "Legcord is a custom client designed to enhance your Discord experience while keeping everything lightweight.",
     "isArchived": false,
     "pushedAt": "2026-11-10T05:40:23Z",
-    "stargazerCount": 3513,
-    "status": "🔥",
+    "stargazerCount": 3527,
+    "status": "",
     "url": "https://github.com/Legcord/Legcord"
   },
   "LionSec/xerosploit": {
@@ -579,47 +579,47 @@
     "description": " A Complete Osint Tool :mag:",
     "isArchived": false,
     "pushedAt": "2026-02-21T11:15:55Z",
-    "stargazerCount": 4417,
+    "stargazerCount": 4461,
     "status": "",
     "url": "https://github.com/Lucksi/Mr.Holmes"
   },
   "Madelena/Metrology-for-Hass": {
     "description": "🎨 Give your Home Assistant a modern and clean facelift. 🟥🟧🟩🟦🟪 24 Variations with 2 Styles + 6 Colors (Magenta Red / Orange / Green / Blue / Purple) + 🌞 Light and 🌚 Dark modes included. Based on Metro and Fluent UI Design Systems from Microsoft Windows.",
     "isArchived": false,
-    "pushedAt": "2024-05-06T02:54:40Z",
+    "pushedAt": "2026-11-30T16:07:08Z",
     "stargazerCount": 690,
-    "status": "💤",
+    "status": "🔥",
     "url": "https://github.com/Madelena/Metrology-for-Hass"
   },
   "Madelena/hass-config-public": {
     "description": "My Dashboards for Home Assistant - Advanced data visualizations, responsive design, a neat maximalist Metro Live Tile layout, and an ultraminimal tablet layout!",
     "isArchived": false,
     "pushedAt": "2023-08-01T01:43:18Z",
-    "stargazerCount": 1182,
+    "stargazerCount": 1184,
     "status": "💤",
     "url": "https://github.com/Madelena/hass-config-public"
   },
   "Mafyuh/iac": {
     "description": "GitOps-driven Infrastructure as Code for my homelab",
     "isArchived": false,
-    "pushedAt": "2026-11-15T00:59:52Z",
-    "stargazerCount": 959,
+    "pushedAt": "2026-12-01T11:58:16Z",
+    "stargazerCount": 957,
     "status": "🔥",
     "url": "https://github.com/Mafyuh/iac"
   },
   "Mail-0/Zero": {
     "description": "Experience email the way you want with Mail0 – the first open source email app that puts your privacy and safety first. Join the discord: https://mail0.link/discord",
     "isArchived": false,
-    "pushedAt": "2026-10-27T01:13:55Z",
-    "stargazerCount": 10890,
+    "pushedAt": "2026-11-15T19:58:20Z",
+    "stargazerCount": 10908,
     "status": "",
     "url": "https://github.com/Mail-0/Zero"
   },
   "Mailu/Mailu": {
     "description": "Insular email distribution - mail server as Docker images",
     "isArchived": false,
-    "pushedAt": "2026-11-14T17:43:32Z",
-    "stargazerCount": 7623,
+    "pushedAt": "2026-11-29T17:26:54Z",
+    "stargazerCount": 7647,
     "status": "🔥",
     "url": "https://github.com/Mailu/Mailu"
   },
@@ -627,7 +627,7 @@
     "description": "remote + silent denial of service for all Android phones. https://smsofdeath.com/ for writeup.",
     "isArchived": false,
     "pushedAt": "2026-10-29T05:28:58Z",
-    "stargazerCount": 564,
+    "stargazerCount": 590,
     "status": "",
     "url": "https://github.com/MarkBlah/smsofdeath"
   },
@@ -643,31 +643,31 @@
     "description": "KeyDecoder app lets you use your smartphone or tablet to decode your mechanical keys in seconds.",
     "isArchived": false,
     "pushedAt": "2024-02-04T23:25:50Z",
-    "stargazerCount": 3200,
+    "stargazerCount": 3204,
     "status": "💤",
     "url": "https://github.com/MaximeBeasse/KeyDecoder"
   },
   "MetrolistGroup/Metrolist": {
-    "description": "YouTube Music client for Android",
+    "description": "Material Design YouTube Music client for Android, iOS and desktop",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:39:42Z",
-    "stargazerCount": 14344,
+    "pushedAt": "2026-12-01T12:51:28Z",
+    "stargazerCount": 15504,
     "status": "🔥",
     "url": "https://github.com/MetrolistGroup/Metrolist"
   },
   "MorpheApp/morphe-manager": {
     "description": "Morphe app patcher for Android",
     "isArchived": false,
-    "pushedAt": "2026-11-15T00:16:32Z",
-    "stargazerCount": 10418,
+    "pushedAt": "2026-12-01T12:12:58Z",
+    "stargazerCount": 11065,
     "status": "🔥",
     "url": "https://github.com/MorpheApp/morphe-manager"
   },
   "MorpheApp/morphe-patches": {
     "description": "Morphe Patches",
     "isArchived": false,
-    "pushedAt": "2026-11-15T02:45:56Z",
-    "stargazerCount": 4840,
+    "pushedAt": "2026-12-01T12:46:08Z",
+    "stargazerCount": 5289,
     "status": "🔥",
     "url": "https://github.com/MorpheApp/morphe-patches"
   },
@@ -675,7 +675,7 @@
     "description": "Nagios Core",
     "isArchived": false,
     "pushedAt": "2026-10-27T15:57:17Z",
-    "stargazerCount": 2065,
+    "stargazerCount": 2070,
     "status": "",
     "url": "https://github.com/NagiosEnterprises/nagioscore"
   },
@@ -683,15 +683,15 @@
     "description": "Python CLI/GUI for Battle.net authenticators: back up TOTP secrets in an encrypted local vault and export QR codes for any authenticator app. Offline features fully work; online attach/retrieve is unverified against Blizzard's API.",
     "isArchived": false,
     "pushedAt": "2026-11-11T03:47:47Z",
-    "stargazerCount": 53,
-    "status": "🔥",
+    "stargazerCount": 55,
+    "status": "",
     "url": "https://github.com/Nighthawk42/bnet_auth_tool"
   },
   "OhMyGuus/I-Still-Dont-Care-About-Cookies": {
     "description": "Debloated fork of the extension \"I don't care about cookies\"",
     "isArchived": false,
-    "pushedAt": "2026-11-15T00:18:27Z",
-    "stargazerCount": 4283,
+    "pushedAt": "2026-12-01T12:12:46Z",
+    "stargazerCount": 4287,
     "status": "🔥",
     "url": "https://github.com/OhMyGuus/I-Still-Dont-Care-About-Cookies"
   },
@@ -699,39 +699,39 @@
     "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
     "isArchived": false,
     "pushedAt": "2026-11-09T07:36:59Z",
-    "stargazerCount": 42487,
-    "status": "🔥",
+    "stargazerCount": 43436,
+    "status": "",
     "url": "https://github.com/OpenBMB/VoxCPM"
   },
   "OpenCut-app/OpenCut": {
     "description": "The open-source CapCut alternative",
     "isArchived": false,
     "pushedAt": "2026-09-24T09:24:44Z",
-    "stargazerCount": 98370,
+    "stargazerCount": 99705,
     "status": "",
     "url": "https://github.com/OpenCut-app/OpenCut"
   },
   "OpenRCT2/OpenRCT2": {
     "description": "An open source re-implementation of RollerCoaster Tycoon 2 🎢",
     "isArchived": false,
-    "pushedAt": "2026-11-14T17:35:10Z",
-    "stargazerCount": 16582,
+    "pushedAt": "2026-12-01T04:04:52Z",
+    "stargazerCount": 16635,
     "status": "🔥",
     "url": "https://github.com/OpenRCT2/OpenRCT2"
   },
   "OpenWhispr/openwhispr": {
     "description": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",
     "isArchived": false,
-    "pushedAt": "2026-11-13T18:54:10Z",
-    "stargazerCount": 11578,
+    "pushedAt": "2026-12-01T12:26:19Z",
+    "stargazerCount": 12494,
     "status": "🔥",
     "url": "https://github.com/OpenWhispr/openwhispr"
   },
   "P-Adamiec/Free-Games-Claimer-Remaster": {
     "description": "A complete ground-up Python remaster inspired by https://github.com/vogler/free-games-claimer",
     "isArchived": false,
-    "pushedAt": "2026-11-08T20:35:15Z",
-    "stargazerCount": 503,
+    "pushedAt": "2026-11-30T04:36:29Z",
+    "stargazerCount": 518,
     "status": "🔥",
     "url": "https://github.com/P-Adamiec/Free-Games-Claimer-Remaster"
   },
@@ -739,15 +739,15 @@
     "description": "All configs files of my house configuration !",
     "isArchived": false,
     "pushedAt": "2023-11-29T13:52:47Z",
-    "stargazerCount": 150,
+    "stargazerCount": 149,
     "status": "💤",
     "url": "https://github.com/PAPAMICA/home-config"
   },
   "ParadevAI/Paradev": {
     "description": "Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T02:51:23Z",
-    "stargazerCount": 16303,
+    "pushedAt": "2026-12-01T12:30:46Z",
+    "stargazerCount": 17030,
     "status": "🔥",
     "url": "https://github.com/ParadevAI/Paradev"
   },
@@ -755,23 +755,23 @@
     "description": "Github 2 Forgejo: This script migrates your GitHub repositories to a Forgejo instance using the Forgejo API. It fetches your repositories from GitHub and automatically creates matching repositories on Forgejo. Use it for backups, migrating, or maintaining a self-hosted mirror of your GitHub projects.",
     "isArchived": false,
     "pushedAt": "2026-06-08T20:26:36Z",
-    "stargazerCount": 116,
+    "stargazerCount": 118,
     "status": "",
     "url": "https://github.com/PatNei/GITHUB2FORGEJO"
   },
   "PlakarKorp/plakar": {
     "description": "plakar is a backup solution powered by Kloset and ptar",
     "isArchived": false,
-    "pushedAt": "2026-11-14T19:21:30Z",
-    "stargazerCount": 2172,
+    "pushedAt": "2026-12-01T08:45:39Z",
+    "stargazerCount": 2226,
     "status": "🔥",
     "url": "https://github.com/PlakarKorp/plakar"
   },
   "Pumpkin-MC/Pumpkin": {
     "description": "Empowering everyone to host fast and efficient Minecraft servers",
     "isArchived": false,
-    "pushedAt": "2026-11-14T23:23:23Z",
-    "stargazerCount": 12972,
+    "pushedAt": "2026-12-01T06:04:47Z",
+    "stargazerCount": 13153,
     "status": "🔥",
     "url": "https://github.com/Pumpkin-MC/Pumpkin"
   },
@@ -787,15 +787,15 @@
     "description": "💊 Application to use ReVanced on Android ",
     "isArchived": false,
     "pushedAt": "2026-07-29T18:18:23Z",
-    "stargazerCount": 30176,
+    "stargazerCount": 30299,
     "status": "",
     "url": "https://github.com/ReVanced/revanced-manager"
   },
   "Salvoxia/immich-folder-album-creator": {
     "description": "Automatically create and populate albums in Immich from a folder structure in external libraries",
     "isArchived": false,
-    "pushedAt": "2026-11-14T22:05:27Z",
-    "stargazerCount": 1220,
+    "pushedAt": "2026-11-25T21:47:54Z",
+    "stargazerCount": 1240,
     "status": "🔥",
     "url": "https://github.com/Salvoxia/immich-folder-album-creator"
   },
@@ -803,7 +803,7 @@
     "description": "samba - (ghcr.io/servercontainers/samba) (+ optional zeroconf, wsdd2 & time machine) on alpine [x86 + arm]",
     "isArchived": false,
     "pushedAt": "2026-07-11T06:29:40Z",
-    "stargazerCount": 681,
+    "stargazerCount": 683,
     "status": "",
     "url": "https://github.com/ServerContainers/samba"
   },
@@ -811,7 +811,7 @@
     "description": "The World of Warcraft Armory is a vast searchable database of information for World of Warcraft - taken straight from the real servers and presented in a user-friendly interface. Since the Armory pulls its data from the actual game servers, it is the most comprehensive and up-to-date database on the characters, arena teams, guilds, and items of World of Warcraft in existence.",
     "isArchived": false,
     "pushedAt": "2016-04-15T00:06:10Z",
-    "stargazerCount": 191,
+    "stargazerCount": 190,
     "status": "💤",
     "url": "https://github.com/Shadez/wowarmory"
   },
@@ -819,7 +819,7 @@
     "description": "Fawkes, privacy preserving tool against facial recognition systems. More info at https://sandlab.cs.uchicago.edu/fawkes",
     "isArchived": false,
     "pushedAt": "2023-08-02T16:26:04Z",
-    "stargazerCount": 5625,
+    "stargazerCount": 5628,
     "status": "💤",
     "url": "https://github.com/Shawn-Shan/fawkes"
   },
@@ -827,31 +827,31 @@
     "description": "🎨 Aesthetic wallpaper collection gathered over a year! Catppuccin, Nord, One Dark themes & cozy vibes. Free for everyone to enjoy 🌟",
     "isArchived": false,
     "pushedAt": "2026-09-29T15:19:11Z",
-    "stargazerCount": 1903,
+    "stargazerCount": 1959,
     "status": "",
     "url": "https://github.com/SleepyCatHey/CozyPixels"
   },
   "SmilyOrg/photofield": {
     "description": " A self-hosted non-invasive single-binary photo gallery with a focus on speed and simplicity.",
     "isArchived": false,
-    "pushedAt": "2026-11-13T17:49:25Z",
-    "stargazerCount": 618,
-    "status": "🔥",
+    "pushedAt": "2026-11-19T20:22:07Z",
+    "stargazerCount": 622,
+    "status": "",
     "url": "https://github.com/SmilyOrg/photofield"
   },
   "SpacehuhnTech/esp8266_deauther": {
     "description": "Affordable WiFi hacking platform for testing and learning",
     "isArchived": false,
     "pushedAt": "2024-08-14T17:38:08Z",
-    "stargazerCount": 15106,
+    "stargazerCount": 15143,
     "status": "💤",
     "url": "https://github.com/SpacehuhnTech/esp8266_deauther"
   },
   "Stirling-Tools/Stirling-PDF": {
     "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:27:49Z",
-    "stargazerCount": 96609,
+    "pushedAt": "2026-12-01T12:50:20Z",
+    "stargazerCount": 97842,
     "status": "🔥",
     "url": "https://github.com/Stirling-Tools/Stirling-PDF"
   },
@@ -859,23 +859,23 @@
     "description": "",
     "isArchived": false,
     "pushedAt": "2026-10-25T11:39:50Z",
-    "stargazerCount": 1036,
+    "stargazerCount": 1041,
     "status": "",
     "url": "https://github.com/Stunkymonkey/nautilus-open-any-terminal"
   },
   "SunshineStream/Sunshine": {
     "description": "Self-hosted game stream host for Moonlight.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T01:38:05Z",
-    "stargazerCount": 43423,
+    "pushedAt": "2026-12-01T12:29:08Z",
+    "stargazerCount": 44173,
     "status": "🔥",
     "url": "https://github.com/SunshineStream/Sunshine"
   },
   "TandoorRecipes/recipes": {
     "description": "Application for managing recipes, planning meals, building shopping lists and much much more!",
     "isArchived": false,
-    "pushedAt": "2026-11-12T17:23:21Z",
-    "stargazerCount": 8738,
+    "pushedAt": "2026-12-01T06:23:30Z",
+    "stargazerCount": 8754,
     "status": "🔥",
     "url": "https://github.com/TandoorRecipes/recipes"
   },
@@ -883,15 +883,15 @@
     "description": "Ad-Free, New Features & Freedom",
     "isArchived": true,
     "pushedAt": "2025-08-15T13:13:07Z",
-    "stargazerCount": 12107,
+    "stargazerCount": 12084,
     "status": "📦",
     "url": "https://github.com/Team-xManager/xManager"
   },
   "TecharoHQ/anubis": {
     "description": "Weighs the soul of incoming HTTP requests to stop AI crawlers",
     "isArchived": false,
-    "pushedAt": "2026-11-09T00:37:14Z",
-    "stargazerCount": 24173,
+    "pushedAt": "2026-11-30T08:53:36Z",
+    "stargazerCount": 24534,
     "status": "🔥",
     "url": "https://github.com/TecharoHQ/anubis"
   },
@@ -914,64 +914,64 @@
   "TryGhost/Ghost": {
     "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T10:21:49Z",
-    "stargazerCount": 55823,
+    "pushedAt": "2026-12-01T12:55:06Z",
+    "stargazerCount": 55965,
     "status": "🔥",
     "url": "https://github.com/TryGhost/Ghost"
   },
   "Universal-Debloater-Alliance/universal-android-debloater-next-generation": {
     "description": "Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device.",
     "isArchived": false,
-    "pushedAt": "2026-11-05T20:35:58Z",
-    "stargazerCount": 10085,
-    "status": "",
+    "pushedAt": "2026-11-28T05:18:09Z",
+    "stargazerCount": 10458,
+    "status": "🔥",
     "url": "https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation"
   },
   "V4bel/dirtyfrag": {
     "description": "",
     "isArchived": false,
     "pushedAt": "2026-05-10T17:29:21Z",
-    "stargazerCount": 5268,
+    "stargazerCount": 5358,
     "status": "",
     "url": "https://github.com/V4bel/dirtyfrag"
   },
   "Vencord/Vesktop": {
     "description": "Vesktop is a custom Discord App aiming to give you better performance and improve linux support",
     "isArchived": false,
-    "pushedAt": "2026-11-12T03:18:15Z",
-    "stargazerCount": 8624,
+    "pushedAt": "2026-11-29T17:26:14Z",
+    "stargazerCount": 8663,
     "status": "🔥",
     "url": "https://github.com/Vencord/Vesktop"
   },
   "Vendicated/Vencord": {
     "description": "The cutest Discord modification",
     "isArchived": false,
-    "pushedAt": "2026-11-11T03:35:16Z",
-    "stargazerCount": 14519,
+    "pushedAt": "2026-11-30T02:07:58Z",
+    "stargazerCount": 14621,
     "status": "🔥",
     "url": "https://github.com/Vendicated/Vencord"
   },
   "Vhonowslend/StreamFX-Public": {
     "description": "StreamFX is a plugin for OBS® Studio which adds many new effects, filters, sources, transitions and encoders! Be it 3D Transform, Blur, complex Masking, or even custom shaders, you'll find it all here. ",
-    "isArchived": true,
+    "isArchived": false,
     "pushedAt": "2024-12-13T06:41:33Z",
     "stargazerCount": 4189,
-    "status": "📦",
+    "status": "💤",
     "url": "https://github.com/Vhonowslend/StreamFX-Public"
   },
   "Vinzent03/obsidian-git": {
     "description": "Integrate Git version control with automatic commit-and-sync and other advanced features in Obsidian.md",
     "isArchived": false,
-    "pushedAt": "2026-11-05T02:04:12Z",
-    "stargazerCount": 12276,
-    "status": "",
+    "pushedAt": "2026-11-29T19:40:57Z",
+    "stargazerCount": 12363,
+    "status": "🔥",
     "url": "https://github.com/Vinzent03/obsidian-git"
   },
   "WaLLy3K/wally3k.github.io": {
     "description": "Repo for Firebog hosting",
     "isArchived": false,
     "pushedAt": "2025-12-15T10:26:42Z",
-    "stargazerCount": 923,
+    "stargazerCount": 924,
     "status": "",
     "url": "https://github.com/WaLLy3K/wally3k.github.io"
   },
@@ -979,7 +979,7 @@
     "description": "🎲 A powerful tool to manage game servers. Equipped with a GUI for server admins to install, import, start, stop, restart, update, and automate multiple servers with a push of a button.",
     "isArchived": false,
     "pushedAt": "2025-12-26T01:59:53Z",
-    "stargazerCount": 641,
+    "stargazerCount": 642,
     "status": "",
     "url": "https://github.com/WindowsGSM/WindowsGSM"
   },
@@ -995,42 +995,42 @@
     "description": "Self hosted Spotify tracking dashboard",
     "isArchived": false,
     "pushedAt": "2026-07-10T11:43:35Z",
-    "stargazerCount": 4631,
+    "stargazerCount": 4634,
     "status": "",
     "url": "https://github.com/Yooooomi/your_spotify"
   },
   "YusufB5/ASCILINE": {
     "description": "A high-performance ASCII video rendering engine featuring real-time WebSocket binary streaming and an isolated compiler for serverless static generation. Built for low-latency 30 FPS playback on HTML5 Canvas.",
     "isArchived": false,
-    "pushedAt": "2026-11-12T19:52:04Z",
-    "stargazerCount": 2808,
-    "status": "🔥",
+    "pushedAt": "2026-11-19T08:20:46Z",
+    "stargazerCount": 2821,
+    "status": "",
     "url": "https://github.com/YusufB5/ASCILINE"
   },
   "ZKjellberg/dark-souls-3-cheat-sheet": {
     "description": "Checklist for Dark Souls 3 using HTML5 storage to retain progress",
     "isArchived": false,
     "pushedAt": "2026-09-06T22:47:43Z",
-    "stargazerCount": 368,
+    "stargazerCount": 367,
     "status": "",
     "url": "https://github.com/ZKjellberg/dark-souls-3-cheat-sheet"
   },
   "Zagitta/gpu-unlock": {
     "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
     "isArchived": false,
-    "pushedAt": "2026-10-29T02:30:54Z",
-    "stargazerCount": 19562,
+    "pushedAt": "2026-11-18T23:46:12Z",
+    "stargazerCount": 21701,
     "status": "",
     "url": "https://github.com/Zagitta/gpu-unlock"
   },
   "_meta": {
-    "last_refresh_at": "2026-11-15T03:44:23.279755+00:00"
+    "last_refresh_at": "2026-12-01T12:56:52.437790+00:00"
   },
   "acaudwell/Gource": {
     "description": "software version control visualization",
     "isArchived": false,
     "pushedAt": "2026-03-06T05:51:40Z",
-    "stargazerCount": 13214,
+    "stargazerCount": 13225,
     "status": "",
     "url": "https://github.com/acaudwell/Gource"
   },
@@ -1038,7 +1038,7 @@
     "description": "A huge collection of polybar themes with different styles, colors and variants.",
     "isArchived": false,
     "pushedAt": "2026-08-18T15:19:10Z",
-    "stargazerCount": 6265,
+    "stargazerCount": 6261,
     "status": "",
     "url": "https://github.com/adi1090x/polybar-themes"
   },
@@ -1046,7 +1046,7 @@
     "description": "A port of Doom (1993) that runs inside a PDF file",
     "isArchived": false,
     "pushedAt": "2026-02-12T01:22:00Z",
-    "stargazerCount": 3881,
+    "stargazerCount": 3901,
     "status": "",
     "url": "https://github.com/ading2210/doompdf"
   },
@@ -1054,23 +1054,23 @@
     "description": "Linux running inside a PDF file via a RISC-V emulator",
     "isArchived": false,
     "pushedAt": "2025-02-02T12:26:15Z",
-    "stargazerCount": 5124,
+    "stargazerCount": 5245,
     "status": "💤",
     "url": "https://github.com/ading2210/linuxpdf"
   },
   "ahmedkhaleel2004/gitdiagram": {
     "description": "Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.",
     "isArchived": false,
-    "pushedAt": "2026-11-11T14:08:32Z",
-    "stargazerCount": 18931,
+    "pushedAt": "2026-11-30T14:38:48Z",
+    "stargazerCount": 19187,
     "status": "🔥",
     "url": "https://github.com/ahmedkhaleel2004/gitdiagram"
   },
   "alam00000/bentopdf": {
     "description": "The Privacy First PDF Toolkit",
     "isArchived": false,
-    "pushedAt": "2026-11-14T18:44:15Z",
-    "stargazerCount": 16367,
+    "pushedAt": "2026-12-01T04:39:26Z",
+    "stargazerCount": 16568,
     "status": "🔥",
     "url": "https://github.com/alam00000/bentopdf"
   },
@@ -1078,7 +1078,7 @@
     "description": "An automated e-mail OSINT tool",
     "isArchived": false,
     "pushedAt": "2024-02-02T13:10:43Z",
-    "stargazerCount": 6080,
+    "stargazerCount": 6106,
     "status": "💤",
     "url": "https://github.com/alpkeskin/mosint"
   },
@@ -1093,16 +1093,16 @@
   "anomalyco/opencode": {
     "description": "The open source coding agent.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:39:00Z",
-    "stargazerCount": 226892,
+    "pushedAt": "2026-12-01T12:50:00Z",
+    "stargazerCount": 230389,
     "status": "🔥",
     "url": "https://github.com/anomalyco/opencode"
   },
   "ansible/awx": {
     "description": "AWX provides a web-based user interface, REST API, and task engine built on top of Ansible. It is one of the upstream projects for Red Hat Ansible Automation Platform.",
     "isArchived": false,
-    "pushedAt": "2026-11-13T17:41:45Z",
-    "stargazerCount": 15626,
+    "pushedAt": "2026-11-26T00:01:59Z",
+    "stargazerCount": 15654,
     "status": "🔥",
     "url": "https://github.com/ansible/awx"
   },
@@ -1110,7 +1110,7 @@
     "description": "Firefox privacy, security and anti-tracking: a comprehensive user.js template for configuration and hardening",
     "isArchived": false,
     "pushedAt": "2026-10-31T01:14:14Z",
-    "stargazerCount": 12989,
+    "stargazerCount": 13013,
     "status": "",
     "url": "https://github.com/arkenfox/user.js"
   },
@@ -1118,8 +1118,8 @@
     "description": "Find duplicate files",
     "isArchived": false,
     "pushedAt": "2026-11-12T00:39:16Z",
-    "stargazerCount": 7965,
-    "status": "🔥",
+    "stargazerCount": 7991,
+    "status": "",
     "url": "https://github.com/arsenetar/dupeguru"
   },
   "arturssmirnovs/github-profile-views-counter": {
@@ -1133,24 +1133,24 @@
   "autobrr/netronome": {
     "description": "Netronome is a modern network speed testing and monitoring tool built with Go and React.",
     "isArchived": false,
-    "pushedAt": "2026-11-13T07:09:52Z",
-    "stargazerCount": 1439,
+    "pushedAt": "2026-11-28T12:38:19Z",
+    "stargazerCount": 1465,
     "status": "🔥",
     "url": "https://github.com/autobrr/netronome"
   },
   "autobrr/qui": {
     "description": "A fast, single-binary qBittorrent web UI: manage multiple instances, automate torrent workflows, and cross-seed across trackers.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T00:58:57Z",
-    "stargazerCount": 4795,
+    "pushedAt": "2026-12-01T12:48:49Z",
+    "stargazerCount": 4867,
     "status": "🔥",
     "url": "https://github.com/autobrr/qui"
   },
   "awesome-selfhosted/awesome-selfhosted": {
     "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
     "isArchived": false,
-    "pushedAt": "2026-11-07T11:49:42Z",
-    "stargazerCount": 337133,
+    "pushedAt": "2026-11-28T14:55:37Z",
+    "stargazerCount": 342187,
     "status": "🔥",
     "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
   },
@@ -1174,7 +1174,7 @@
     "description": "1.12.1 WoW client mod that expands on API functionalities",
     "isArchived": false,
     "pushedAt": "2026-08-15T11:36:18Z",
-    "stargazerCount": 190,
+    "stargazerCount": 192,
     "status": "",
     "url": "https://github.com/balakethelock/SuperWoW"
   },
@@ -1182,47 +1182,47 @@
     "description": "French transformer language model for FUTO Keyboard (fr): 36M LLaMA matching the official ml4 spec, trained locally on a consumer GPU. GGUF models ship as release assets. Code MIT, weights CC BY-SA 4.0.",
     "isArchived": false,
     "pushedAt": "2026-11-14T08:58:37Z",
-    "stargazerCount": 2,
-    "status": "🔥",
+    "stargazerCount": 3,
+    "status": "",
     "url": "https://github.com/baltoche/futo-keyboard-lm-fr"
   },
   "be5invis/Iosevka": {
     "description": "Versatile typeface for code, from code.",
     "isArchived": false,
-    "pushedAt": "2026-11-11T14:43:09Z",
-    "stargazerCount": 23253,
+    "pushedAt": "2026-11-29T08:23:33Z",
+    "stargazerCount": 23435,
     "status": "🔥",
     "url": "https://github.com/be5invis/Iosevka"
   },
   "beekeeper-studio/beekeeper-studio": {
     "description": "Modern and easy to use database GUI & SQL client for MySQL, Postgres, SQLite, SQL Server, ClickHouse, and more. Linux, MacOS, and Windows.",
     "isArchived": false,
-    "pushedAt": "2026-11-13T21:40:20Z",
-    "stargazerCount": 23891,
+    "pushedAt": "2026-12-01T08:04:48Z",
+    "stargazerCount": 23949,
     "status": "🔥",
     "url": "https://github.com/beekeeper-studio/beekeeper-studio"
   },
   "beemdevelopment/Aegis": {
     "description": "A free, secure and open source app for Android to manage your 2-step verification tokens.",
     "isArchived": false,
-    "pushedAt": "2026-09-06T10:30:01Z",
-    "stargazerCount": 13548,
-    "status": "",
+    "pushedAt": "2026-11-27T12:25:54Z",
+    "stargazerCount": 13683,
+    "status": "🔥",
     "url": "https://github.com/beemdevelopment/Aegis"
   },
   "beeper/self-host": {
     "description": "Learn how to self-host Beeper",
     "isArchived": true,
     "pushedAt": "2024-02-05T06:15:55Z",
-    "stargazerCount": 1067,
+    "stargazerCount": 1066,
     "status": "📦",
     "url": "https://github.com/beeper/self-host"
   },
   "beetbox/beets": {
     "description": "music library manager and MusicBrainz tagger",
     "isArchived": false,
-    "pushedAt": "2026-11-14T13:34:09Z",
-    "stargazerCount": 15942,
+    "pushedAt": "2026-11-28T06:48:55Z",
+    "stargazerCount": 16008,
     "status": "🔥",
     "url": "https://github.com/beetbox/beets"
   },
@@ -1230,7 +1230,7 @@
     "description": "Web based tool for exporting scrobbles",
     "isArchived": false,
     "pushedAt": "2026-08-07T18:42:35Z",
-    "stargazerCount": 566,
+    "stargazerCount": 567,
     "status": "",
     "url": "https://github.com/benfoxall/lastfm-to-csv"
   },
@@ -1238,7 +1238,7 @@
     "description": "🔎 Most Advanced Open Source Intelligence (OSINT) Framework for scanning IP Address, Emails, Websites, Organizations.",
     "isArchived": false,
     "pushedAt": "2023-09-26T10:12:16Z",
-    "stargazerCount": 2866,
+    "stargazerCount": 2875,
     "status": "💤",
     "url": "https://github.com/bhavsec/reconspider"
   },
@@ -1246,40 +1246,40 @@
     "description": "Scrape the Twitter Frontend API without authentication.",
     "isArchived": true,
     "pushedAt": "2023-10-30T05:53:33Z",
-    "stargazerCount": 4005,
+    "stargazerCount": 4009,
     "status": "📦",
     "url": "https://github.com/bisguzar/twitter-scraper"
   },
   "blacklanternsecurity/bbot": {
     "description": "The recursive internet scanner for hackers. 🧡",
     "isArchived": false,
-    "pushedAt": "2026-11-15T02:50:14Z",
-    "stargazerCount": 11125,
+    "pushedAt": "2026-12-01T12:56:21Z",
+    "stargazerCount": 11389,
     "status": "🔥",
     "url": "https://github.com/blacklanternsecurity/bbot"
   },
   "blader/humanizer": {
     "description": "Agent skill that removes signs of AI-generated writing from text",
     "isArchived": false,
-    "pushedAt": "2026-11-10T01:35:15Z",
-    "stargazerCount": 69166,
-    "status": "🔥",
+    "pushedAt": "2026-11-19T18:53:14Z",
+    "stargazerCount": 75689,
+    "status": "",
     "url": "https://github.com/blader/humanizer"
   },
   "blakeblackshear/frigate": {
     "description": "NVR with realtime local object detection for IP cameras",
     "isArchived": false,
-    "pushedAt": "2026-11-14T14:34:24Z",
-    "stargazerCount": 37469,
+    "pushedAt": "2026-11-30T23:07:40Z",
+    "stargazerCount": 38095,
     "status": "🔥",
     "url": "https://github.com/blakeblackshear/frigate"
   },
   "bluesky-social/pds": {
     "description": "Bluesky PDS (Personal Data Server) container image, compose file, and documentation",
     "isArchived": false,
-    "pushedAt": "2026-11-02T17:08:13Z",
-    "stargazerCount": 2654,
-    "status": "",
+    "pushedAt": "2026-11-30T22:41:01Z",
+    "stargazerCount": 2663,
+    "status": "🔥",
     "url": "https://github.com/bluesky-social/pds"
   },
   "brandonlw/Psychson": {
@@ -1293,16 +1293,16 @@
   "breezy-weather/breezy-weather": {
     "description": "A feature-rich weather app with good visualizations and more than 50 sources.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T11:22:40Z",
-    "stargazerCount": 11983,
+    "pushedAt": "2026-11-30T14:04:27Z",
+    "stargazerCount": 12193,
     "status": "🔥",
     "url": "https://github.com/breezy-weather/breezy-weather"
   },
   "bryanroscoe/shield_optimizer": {
     "description": "",
     "isArchived": false,
-    "pushedAt": "2026-11-12T16:32:46Z",
-    "stargazerCount": 1904,
+    "pushedAt": "2026-11-30T22:16:51Z",
+    "stargazerCount": 1929,
     "status": "🔥",
     "url": "https://github.com/bryanroscoe/shield_optimizer"
   },
@@ -1310,15 +1310,15 @@
     "description": "Scheduling infrastructure for absolutely everyone.",
     "isArchived": false,
     "pushedAt": "2026-11-13T19:35:07Z",
-    "stargazerCount": 50047,
-    "status": "🔥",
+    "stargazerCount": 50516,
+    "status": "",
     "url": "https://github.com/calcom/cal.diy"
   },
   "career-ops-hq/career-ops": {
     "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T02:24:47Z",
-    "stargazerCount": 82608,
+    "pushedAt": "2026-12-01T12:51:34Z",
+    "stargazerCount": 85863,
     "status": "🔥",
     "url": "https://github.com/career-ops-hq/career-ops"
   },
@@ -1326,7 +1326,7 @@
     "description": "vanity address generator for tor onion v3 (ed25519) hidden services",
     "isArchived": false,
     "pushedAt": "2024-02-15T21:48:39Z",
-    "stargazerCount": 1648,
+    "stargazerCount": 1660,
     "status": "💤",
     "url": "https://github.com/cathugger/mkp224o"
   },
@@ -1334,7 +1334,7 @@
     "description": "🐁 Soothing pastel cursors for GTK/Plasma/Hyprland",
     "isArchived": false,
     "pushedAt": "2026-06-20T23:45:09Z",
-    "stargazerCount": 766,
+    "stargazerCount": 772,
     "status": "",
     "url": "https://github.com/catppuccin/cursors"
   },
@@ -1349,24 +1349,24 @@
   "catppuccin/userstyles": {
     "description": "🖌 Soothing pastel userstyles",
     "isArchived": false,
-    "pushedAt": "2026-11-14T22:33:05Z",
-    "stargazerCount": 1151,
+    "pushedAt": "2026-12-01T02:44:19Z",
+    "stargazerCount": 1156,
     "status": "🔥",
     "url": "https://github.com/catppuccin/userstyles"
   },
   "catppuccin/vscode-icons": {
     "description": "🦊 Soothing pastel icons for VSCode/VSCodium",
     "isArchived": false,
-    "pushedAt": "2026-11-11T17:17:55Z",
-    "stargazerCount": 1042,
+    "pushedAt": "2026-11-30T19:07:06Z",
+    "stargazerCount": 1050,
     "status": "🔥",
     "url": "https://github.com/catppuccin/vscode-icons"
   },
   "chatwoot/chatwoot": {
     "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
     "isArchived": false,
-    "pushedAt": "2026-11-13T13:03:19Z",
-    "stargazerCount": 39900,
+    "pushedAt": "2026-12-01T12:36:55Z",
+    "stargazerCount": 40871,
     "status": "🔥",
     "url": "https://github.com/chatwoot/chatwoot"
   },
@@ -1381,17 +1381,17 @@
   "chubin/wttr.in": {
     "description": ":partly_sunny: The right way to check the weather",
     "isArchived": false,
-    "pushedAt": "2026-11-03T12:36:59Z",
-    "stargazerCount": 30785,
-    "status": "",
+    "pushedAt": "2026-11-24T18:01:43Z",
+    "stargazerCount": 30844,
+    "status": "🔥",
     "url": "https://github.com/chubin/wttr.in"
   },
   "cidrblock/drawthe.net": {
     "description": "drawthe.net draws network diagrams dynamically from a text file describing the placement, layout and icons. Given a yaml file describing the hierarchy of the network and it's connections, a resulting diagram will be created.",
     "isArchived": false,
     "pushedAt": "2026-11-13T14:12:57Z",
-    "stargazerCount": 1183,
-    "status": "🔥",
+    "stargazerCount": 1182,
+    "status": "",
     "url": "https://github.com/cidrblock/drawthe.net"
   },
   "claranet/ansible-role-motd": {
@@ -1414,39 +1414,39 @@
     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
     "isArchived": false,
     "pushedAt": "2026-09-14T19:29:02Z",
-    "stargazerCount": 72711,
+    "stargazerCount": 80930,
     "status": "",
     "url": "https://github.com/cloudflare/security-audit-skill"
   },
   "clusterzx/paperless-ai": {
-    "description": "An automated document analyzer for Paperless-ngx using OpenAI API, Ollama, Deepseek-r1, Azure and all OpenAI API compatible Services to automatically analyze and tag your documents.",
+    "description": "AI companion for Paperless-ngx OR it's own document managment system: automatically titles, tags and files your documents, reads bad scans with local OCR (PaddleOCR, CPU/GPU) and answers questions about your whole archive with cited sources. Works with OpenAI, Claude, Ollama (fully local), Azure and any OpenAI-compatible API.",
     "isArchived": false,
-    "pushedAt": "2026-11-11T21:23:44Z",
-    "stargazerCount": 6026,
+    "pushedAt": "2026-11-30T23:17:08Z",
+    "stargazerCount": 6191,
     "status": "🔥",
     "url": "https://github.com/clusterzx/paperless-ai"
   },
   "cmangos/mangos-wotlk": {
     "description": "C(ontinued)-MaNGOS is about: -- Doing WoW-Emulation Right!",
     "isArchived": false,
-    "pushedAt": "2026-11-14T00:08:23Z",
-    "stargazerCount": 563,
+    "pushedAt": "2026-12-01T12:31:23Z",
+    "stargazerCount": 565,
     "status": "🔥",
     "url": "https://github.com/cmangos/mangos-wotlk"
   },
   "codecrafters-io/build-your-own-x": {
     "description": "Master programming by recreating your favorite technologies from scratch.",
     "isArchived": false,
-    "pushedAt": "2026-11-08T16:38:15Z",
-    "stargazerCount": 562557,
-    "status": "🔥",
+    "pushedAt": "2026-11-19T05:32:02Z",
+    "stargazerCount": 566702,
+    "status": "",
     "url": "https://github.com/codecrafters-io/build-your-own-x"
   },
   "codenoid/github-roast": {
     "description": "Spicy GitHub Roast 🔥",
     "isArchived": false,
     "pushedAt": "2024-08-25T03:39:39Z",
-    "stargazerCount": 760,
+    "stargazerCount": 761,
     "status": "💤",
     "url": "https://github.com/codenoid/github-roast"
   },
@@ -1454,7 +1454,7 @@
     "description": "🏃→🎼  docker run asdlksjfksdf > docker-composerize up",
     "isArchived": false,
     "pushedAt": "2026-10-23T15:15:51Z",
-    "stargazerCount": 3779,
+    "stargazerCount": 3780,
     "status": "",
     "url": "https://github.com/composerize/composerize"
   },
@@ -1462,7 +1462,7 @@
     "description": "A process for automating Docker container base image updates. ",
     "isArchived": true,
     "pushedAt": "2025-12-17T14:44:11Z",
-    "stargazerCount": 24582,
+    "stargazerCount": 24568,
     "status": "📦",
     "url": "https://github.com/containrrr/watchtower"
   },
@@ -1470,15 +1470,15 @@
     "description": "The easiest way to patch Spotify and Youtube Music, without the need to download APKs !",
     "isArchived": false,
     "pushedAt": "2026-04-20T15:01:38Z",
-    "stargazerCount": 622,
+    "stargazerCount": 628,
     "status": "",
     "url": "https://github.com/corentin-c/SpotifyAutoPatcher"
   },
   "crimera/piko": {
     "description": "morphe patches for twitter and instagram",
     "isArchived": false,
-    "pushedAt": "2026-11-15T00:14:27Z",
-    "stargazerCount": 5989,
+    "pushedAt": "2026-12-01T12:10:03Z",
+    "stargazerCount": 6168,
     "status": "🔥",
     "url": "https://github.com/crimera/piko"
   },
@@ -1486,7 +1486,7 @@
     "description": "Calibre-Web but Automated and with tons of New Features! Fully automate and simplify your eBook set up!",
     "isArchived": false,
     "pushedAt": "2026-10-09T13:44:43Z",
-    "stargazerCount": 6613,
+    "stargazerCount": 6697,
     "status": "",
     "url": "https://github.com/crocodilestick/Calibre-Web-Automated"
   },
@@ -1494,23 +1494,23 @@
     "description": "A planetarium for your terminal! Explore stars, planets, constellations, and more, all rendered right in the command line—no telescope required. ✨🪐",
     "isArchived": false,
     "pushedAt": "2026-09-11T16:58:57Z",
-    "stargazerCount": 2545,
+    "stargazerCount": 2634,
     "status": "",
     "url": "https://github.com/da-luce/astroterm"
   },
   "dani-garcia/vaultwarden": {
     "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
     "isArchived": false,
-    "pushedAt": "2026-11-14T23:47:02Z",
-    "stargazerCount": 70740,
+    "pushedAt": "2026-11-30T14:39:24Z",
+    "stargazerCount": 71929,
     "status": "🔥",
     "url": "https://github.com/dani-garcia/vaultwarden"
   },
   "danielmiessler/SecLists": {
     "description": "SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T11:09:10Z",
-    "stargazerCount": 74760,
+    "pushedAt": "2026-12-01T11:14:27Z",
+    "stargazerCount": 75071,
     "status": "🔥",
     "url": "https://github.com/danielmiessler/SecLists"
   },
@@ -1526,23 +1526,23 @@
     "description": "Silicon Labs firmware builder",
     "isArchived": false,
     "pushedAt": "2026-09-11T13:26:41Z",
-    "stargazerCount": 823,
+    "stargazerCount": 824,
     "status": "",
     "url": "https://github.com/darkxst/silabs-firmware-builder"
   },
   "databasus/databasus": {
     "description": "PostgreSQL backup tool with Point-In-Time-Recovery and restore verification",
     "isArchived": false,
-    "pushedAt": "2026-11-14T15:27:46Z",
-    "stargazerCount": 9277,
+    "pushedAt": "2026-11-30T18:44:17Z",
+    "stargazerCount": 9369,
     "status": "🔥",
     "url": "https://github.com/databasus/databasus"
   },
   "davatorium/rofi": {
     "description": "Rofi: A window switcher, application launcher and dmenu replacement",
     "isArchived": false,
-    "pushedAt": "2026-11-14T14:52:10Z",
-    "stargazerCount": 16541,
+    "pushedAt": "2026-11-29T12:12:45Z",
+    "stargazerCount": 16579,
     "status": "🔥",
     "url": "https://github.com/davatorium/rofi"
   },
@@ -1550,7 +1550,7 @@
     "description": "Build a full-featured home server or NAS replacement with an Ubuntu box and this playbook.",
     "isArchived": false,
     "pushedAt": "2026-02-17T17:10:12Z",
-    "stargazerCount": 3801,
+    "stargazerCount": 3800,
     "status": "",
     "url": "https://github.com/davestephens/ansible-nas"
   },
@@ -1565,16 +1565,16 @@
   "debpalash/VoiceStudio": {
     "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:43:35Z",
-    "stargazerCount": 110765,
+    "pushedAt": "2026-12-01T12:41:28Z",
+    "stargazerCount": 121241,
     "status": "🔥",
     "url": "https://github.com/debpalash/VoiceStudio"
   },
   "derailed/k9s": {
     "description": "🐶 Kubernetes CLI To Manage Your Clusters In Style!",
     "isArchived": false,
-    "pushedAt": "2026-11-14T07:28:55Z",
-    "stargazerCount": 34980,
+    "pushedAt": "2026-11-30T16:27:04Z",
+    "stargazerCount": 35132,
     "status": "🔥",
     "url": "https://github.com/derailed/k9s"
   },
@@ -1589,8 +1589,8 @@
   "dev-sec/ansible-collection-hardening": {
     "description": "This Ansible collection provides battle tested hardening for Linux, SSH, nginx, MySQL",
     "isArchived": false,
-    "pushedAt": "2026-11-10T04:05:01Z",
-    "stargazerCount": 5539,
+    "pushedAt": "2026-11-30T19:09:45Z",
+    "stargazerCount": 5559,
     "status": "🔥",
     "url": "https://github.com/dev-sec/ansible-collection-hardening"
   },
@@ -1605,40 +1605,40 @@
   "dgtlmoon/changedetection.io": {
     "description": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan!",
     "isArchived": false,
-    "pushedAt": "2026-11-14T15:52:55Z",
-    "stargazerCount": 35815,
+    "pushedAt": "2026-12-01T12:32:09Z",
+    "stargazerCount": 36159,
     "status": "🔥",
     "url": "https://github.com/dgtlmoon/changedetection.io"
   },
   "diasurgical/devilution": {
     "description": "Diablo devolved - magic behind the 1996 computer game",
     "isArchived": false,
-    "pushedAt": "2025-09-15T02:01:36Z",
-    "stargazerCount": 9019,
-    "status": "💤",
+    "pushedAt": "2026-12-01T12:51:24Z",
+    "stargazerCount": 9015,
+    "status": "🔥",
     "url": "https://github.com/diasurgical/devilution"
   },
   "dino/dino": {
     "description": "Modern XMPP (\"Jabber\") Chat Client using GTK/Vala",
     "isArchived": false,
     "pushedAt": "2026-11-11T15:52:11Z",
-    "stargazerCount": 2507,
-    "status": "🔥",
+    "stargazerCount": 2509,
+    "status": "",
     "url": "https://github.com/dino/dino"
   },
   "dmtrKovalenko/fframes": {
     "description": "programmatic video rendering framework that is actually fast",
     "isArchived": false,
-    "pushedAt": "2026-11-15T00:37:35Z",
-    "stargazerCount": 3106,
+    "pushedAt": "2026-12-01T00:42:48Z",
+    "stargazerCount": 3216,
     "status": "🔥",
     "url": "https://github.com/dmtrKovalenko/fframes"
   },
   "docker-mailserver/docker-mailserver": {
-    "description": "Production-ready fullstack but simple mail server (SMTP, IMAP, LDAP, Antispam, Antivirus, etc.) running inside a container.",
+    "description": "Production-ready fullstack but simple mail server running inside a container.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T12:28:39Z",
-    "stargazerCount": 19752,
+    "pushedAt": "2026-11-27T14:39:30Z",
+    "stargazerCount": 19787,
     "status": "🔥",
     "url": "https://github.com/docker-mailserver/docker-mailserver"
   },
@@ -1646,15 +1646,15 @@
     "description": "Windows inside a Docker container.",
     "isArchived": false,
     "pushedAt": "2026-11-13T20:16:49Z",
-    "stargazerCount": 54197,
-    "status": "🔥",
+    "stargazerCount": 54432,
+    "status": "",
     "url": "https://github.com/dockur/windows"
   },
   "donlon/cloudflare-error-page": {
     "description": "✅Browser ❌Cloudflare ✅Host — Generator for customized Cloudflare error pages. (unofficial)",
     "isArchived": false,
     "pushedAt": "2026-07-06T15:55:44Z",
-    "stargazerCount": 5792,
+    "stargazerCount": 5849,
     "status": "",
     "url": "https://github.com/donlon/cloudflare-error-page"
   },
@@ -1662,31 +1662,31 @@
     "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
     "isArchived": false,
     "pushedAt": "2026-09-15T01:10:09Z",
-    "stargazerCount": 377880,
+    "stargazerCount": 379915,
     "status": "",
     "url": "https://github.com/donnemartin/system-design-primer"
   },
   "dyc3/steamguard-cli": {
     "description": "A linux utility for generating 2FA codes for Steam and managing Steam trade, market, and other confirmations. ",
     "isArchived": false,
-    "pushedAt": "2026-09-22T23:05:04Z",
-    "stargazerCount": 1085,
-    "status": "",
+    "pushedAt": "2026-11-27T03:39:00Z",
+    "stargazerCount": 1105,
+    "status": "🔥",
     "url": "https://github.com/dyc3/steamguard-cli"
   },
   "ebkr/r2modmanPlus": {
     "description": "A simple and easy to use mod manager for several games using Thunderstore",
     "isArchived": false,
-    "pushedAt": "2026-11-09T05:52:13Z",
-    "stargazerCount": 2382,
+    "pushedAt": "2026-12-01T04:31:09Z",
+    "stargazerCount": 2411,
     "status": "🔥",
     "url": "https://github.com/ebkr/r2modmanPlus"
   },
   "elie222/inbox-zero": {
     "description": "The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:41:57Z",
-    "stargazerCount": 13028,
+    "pushedAt": "2026-11-30T15:15:34Z",
+    "stargazerCount": 13188,
     "status": "🔥",
     "url": "https://github.com/elie222/inbox-zero"
   },
@@ -1694,15 +1694,15 @@
     "description": "(⌐■_■) - Deep Reinforcement Learning instrumenting bettercap for WiFi pwning.",
     "isArchived": false,
     "pushedAt": "2026-08-19T09:02:11Z",
-    "stargazerCount": 9265,
+    "stargazerCount": 9276,
     "status": "",
     "url": "https://github.com/evilsocket/pwnagotchi"
   },
   "excalidraw/excalidraw": {
     "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
     "isArchived": false,
-    "pushedAt": "2026-11-14T17:30:29Z",
-    "stargazerCount": 135688,
+    "pushedAt": "2026-12-01T12:51:43Z",
+    "stargazerCount": 136669,
     "status": "🔥",
     "url": "https://github.com/excalidraw/excalidraw"
   },
@@ -1710,7 +1710,7 @@
     "description": "A modern alternative to ls",
     "isArchived": false,
     "pushedAt": "2026-08-06T19:53:22Z",
-    "stargazerCount": 23909,
+    "stargazerCount": 24173,
     "status": "",
     "url": "https://github.com/eza-community/eza"
   },
@@ -1718,15 +1718,15 @@
     "description": "🦄 Record your terminal and generate animated gif images or share a web player",
     "isArchived": false,
     "pushedAt": "2024-08-29T00:40:13Z",
-    "stargazerCount": 16172,
+    "stargazerCount": 16170,
     "status": "💤",
     "url": "https://github.com/faressoft/terminalizer"
   },
   "fastfetch-cli/fastfetch": {
     "description": "A maintained, feature-rich and performance oriented, neofetch like system information tool.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T04:46:10Z",
-    "stargazerCount": 25369,
+    "pushedAt": "2026-12-01T04:37:20Z",
+    "stargazerCount": 25514,
     "status": "🔥",
     "url": "https://github.com/fastfetch-cli/fastfetch"
   },
@@ -1734,15 +1734,15 @@
     "description": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.",
     "isArchived": false,
     "pushedAt": "2026-11-10T09:44:59Z",
-    "stargazerCount": 110577,
-    "status": "🔥",
+    "stargazerCount": 110914,
+    "status": "",
     "url": "https://github.com/fatedier/frp"
   },
   "feldorn/free-games-claimer": {
     "description": "Automatically claims free games and DLCs on the Epic Games Store, Steam, Amazon Prime Gaming and GOG.",
     "isArchived": false,
-    "pushedAt": "2026-11-10T17:57:55Z",
-    "stargazerCount": 152,
+    "pushedAt": "2026-11-26T15:11:35Z",
+    "stargazerCount": 160,
     "status": "🔥",
     "url": "https://github.com/feldorn/free-games-claimer"
   },
@@ -1750,7 +1750,7 @@
     "description": "Fast web fuzzer written in Go",
     "isArchived": false,
     "pushedAt": "2026-09-26T08:58:08Z",
-    "stargazerCount": 17055,
+    "stargazerCount": 17144,
     "status": "",
     "url": "https://github.com/ffuf/ffuf"
   },
@@ -1765,41 +1765,49 @@
   "fluxerapp/fluxer": {
     "description": "A free and open source instant messaging and VoIP chat app built for friends, groups, and communities.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T21:06:26Z",
-    "stargazerCount": 10873,
+    "pushedAt": "2026-12-01T03:54:17Z",
+    "stargazerCount": 11211,
     "status": "🔥",
     "url": "https://github.com/fluxerapp/fluxer"
   },
   "fosrl/pangolin": {
     "description": "Modern networking and security platform providing secure access and connectivity to apps, infrastructure, and AI workloads. Connect and protect your users.",
     "isArchived": false,
-    "pushedAt": "2026-11-13T21:56:50Z",
-    "stargazerCount": 23753,
+    "pushedAt": "2026-12-01T01:38:36Z",
+    "stargazerCount": 24085,
     "status": "🔥",
     "url": "https://github.com/fosrl/pangolin"
   },
   "fplanque/HomeBoard": {
     "description": "A launcher for Android TV and Google TV that puts your apps, cameras, alerts and Home Assistant on one calm screen. No banners to scroll past, no account to create.",
     "isArchived": false,
-    "pushedAt": "2026-11-13T16:27:38Z",
-    "stargazerCount": 40,
+    "pushedAt": "2026-11-30T22:44:51Z",
+    "stargazerCount": 44,
     "status": "🔥",
     "url": "https://github.com/fplanque/HomeBoard"
   },
   "gabehf/Koito": {
     "description": "Koito is a modern, themeable scrobbler that you can use with any program that scrobbles to a custom ListenBrainz URL",
     "isArchived": false,
-    "pushedAt": "2026-07-23T05:32:52Z",
-    "stargazerCount": 1128,
-    "status": "",
+    "pushedAt": "2026-11-28T19:59:37Z",
+    "stargazerCount": 1288,
+    "status": "🔥",
     "url": "https://github.com/gabehf/Koito"
+  },
+  "gary23w/f-ck_data_brokers": {
+    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "isArchived": false,
+    "pushedAt": "2026-12-01T11:22:52Z",
+    "stargazerCount": 3445,
+    "status": "🔥",
+    "url": "https://github.com/gary23w/f-ck_data_brokers"
   },
   "gautamkrishnar/blog-post-workflow": {
     "description": "Show your latest blog posts from any sources or StackOverflow activity or Youtube Videos on your GitHub profile/project readme automatically using the RSS feed",
     "isArchived": false,
-    "pushedAt": "2026-10-07T07:23:39Z",
-    "stargazerCount": 3453,
-    "status": "",
+    "pushedAt": "2026-11-29T04:06:00Z",
+    "stargazerCount": 3458,
+    "status": "🔥",
     "url": "https://github.com/gautamkrishnar/blog-post-workflow"
   },
   "geerlingguy/ansible-role-node_exporter": {
@@ -1807,38 +1815,38 @@
     "isArchived": false,
     "pushedAt": "2025-11-28T04:12:22Z",
     "stargazerCount": 143,
-    "status": "",
+    "status": "💤",
     "url": "https://github.com/geerlingguy/ansible-role-node_exporter"
   },
   "geerlingguy/internet-pi": {
     "description": "Raspberry Pi config for all things Internet.",
     "isArchived": false,
-    "pushedAt": "2026-08-23T15:39:21Z",
-    "stargazerCount": 4721,
+    "pushedAt": "2026-11-22T04:59:05Z",
+    "stargazerCount": 4722,
     "status": "",
     "url": "https://github.com/geerlingguy/internet-pi"
   },
   "gethomepage/homepage": {
     "description": "A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T01:01:20Z",
-    "stargazerCount": 33677,
+    "pushedAt": "2026-12-01T12:23:52Z",
+    "stargazerCount": 33895,
     "status": "🔥",
     "url": "https://github.com/gethomepage/homepage"
   },
   "getumbrel/umbrel": {
     "description": "An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 300 apps in the Umbrel App Store.",
     "isArchived": false,
-    "pushedAt": "2026-11-03T17:15:10Z",
-    "stargazerCount": 12573,
-    "status": "",
+    "pushedAt": "2026-11-25T16:08:35Z",
+    "stargazerCount": 12649,
+    "status": "🔥",
     "url": "https://github.com/getumbrel/umbrel"
   },
   "ghostty-org/ghostty": {
     "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T01:14:39Z",
-    "stargazerCount": 64116,
+    "pushedAt": "2026-12-01T09:04:23Z",
+    "stargazerCount": 64671,
     "status": "🔥",
     "url": "https://github.com/ghostty-org/ghostty"
   },
@@ -1846,23 +1854,23 @@
     "description": "A manager for game achievements in Steam.",
     "isArchived": false,
     "pushedAt": "2026-03-19T09:35:09Z",
-    "stargazerCount": 9412,
+    "stargazerCount": 9517,
     "status": "",
     "url": "https://github.com/gibbed/SteamAchievementManager"
   },
   "gitroomhq/postiz-app": {
     "description": "📨 The ultimate agentic social media scheduling tool 🤖",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:09:56Z",
-    "stargazerCount": 41620,
+    "pushedAt": "2026-12-01T12:53:38Z",
+    "stargazerCount": 42787,
     "status": "🔥",
     "url": "https://github.com/gitroomhq/postiz-app"
   },
   "glanceapp/glance": {
     "description": "A self-hosted dashboard that puts all your feeds in one place",
     "isArchived": false,
-    "pushedAt": "2026-11-07T15:59:44Z",
-    "stargazerCount": 38197,
+    "pushedAt": "2026-11-29T21:54:07Z",
+    "stargazerCount": 38444,
     "status": "🔥",
     "url": "https://github.com/glanceapp/glance"
   },
@@ -1870,63 +1878,63 @@
     "description": "The ever popular kitty-that-follows-your-mouse-pointer",
     "isArchived": false,
     "pushedAt": "2019-02-02T22:04:01Z",
-    "stargazerCount": 270,
+    "stargazerCount": 273,
     "status": "💤",
     "url": "https://github.com/glreno/oneko"
   },
   "goharbor/harbor": {
-    "description": "An open source trusted cloud native registry project that stores, signs, and scans content.",
+    "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
     "isArchived": false,
-    "pushedAt": "2026-11-13T11:16:55Z",
-    "stargazerCount": 29728,
+    "pushedAt": "2026-12-01T05:48:34Z",
+    "stargazerCount": 29838,
     "status": "🔥",
     "url": "https://github.com/goharbor/harbor"
   },
   "google/cadvisor": {
     "description": "Analyzes resource usage and performance characteristics of running containers.",
     "isArchived": false,
-    "pushedAt": "2026-10-12T18:03:59Z",
-    "stargazerCount": 19529,
+    "pushedAt": "2026-11-20T16:00:13Z",
+    "stargazerCount": 19564,
     "status": "",
     "url": "https://github.com/google/cadvisor"
   },
   "gorhill/uBlock": {
     "description": "uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T19:18:25Z",
-    "stargazerCount": 69326,
+    "pushedAt": "2026-11-30T14:14:42Z",
+    "stargazerCount": 69876,
     "status": "🔥",
     "url": "https://github.com/gorhill/uBlock"
   },
   "grafana/docker-otel-lgtm": {
     "description": "An OpenTelemetry backend in a Docker container image",
     "isArchived": false,
-    "pushedAt": "2026-11-14T04:03:19Z",
-    "stargazerCount": 2164,
+    "pushedAt": "2026-12-01T10:02:42Z",
+    "stargazerCount": 2178,
     "status": "🔥",
     "url": "https://github.com/grafana/docker-otel-lgtm"
   },
   "grafana/loki": {
     "description": "Like Prometheus, but for logs.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:05:05Z",
-    "stargazerCount": 29159,
+    "pushedAt": "2026-12-01T12:55:33Z",
+    "stargazerCount": 29310,
     "status": "🔥",
     "url": "https://github.com/grafana/loki"
   },
   "gramps-project/gramps-web": {
     "description": "Open Source Online Genealogy System",
     "isArchived": false,
-    "pushedAt": "2026-11-14T19:48:36Z",
-    "stargazerCount": 1826,
+    "pushedAt": "2026-11-30T10:45:52Z",
+    "stargazerCount": 1876,
     "status": "🔥",
     "url": "https://github.com/gramps-project/gramps-web"
   },
   "gtsteffaniak/filebrowser": {
     "description": "📂 Web File Browser",
     "isArchived": false,
-    "pushedAt": "2026-11-15T02:46:20Z",
-    "stargazerCount": 9164,
+    "pushedAt": "2026-12-01T03:02:59Z",
+    "stargazerCount": 9411,
     "status": "🔥",
     "url": "https://github.com/gtsteffaniak/filebrowser"
   },
@@ -1934,7 +1942,7 @@
     "description": "A web frontend for the headscale Tailscale-compatible coordination server",
     "isArchived": false,
     "pushedAt": "2026-03-16T19:37:30Z",
-    "stargazerCount": 2746,
+    "stargazerCount": 2748,
     "status": "",
     "url": "https://github.com/gurucomputing/headscale-ui"
   },
@@ -1950,7 +1958,7 @@
     "description": "a minimal, distraction-free chat application",
     "isArchived": false,
     "pushedAt": "2026-10-26T19:02:32Z",
-    "stargazerCount": 1454,
+    "stargazerCount": 1455,
     "status": "",
     "url": "https://github.com/hack-chat/main"
   },
@@ -1958,15 +1966,15 @@
     "description": "A repository containing many free shaders to use with ghostty (the terminal)",
     "isArchived": false,
     "pushedAt": "2026-11-03T17:24:39Z",
-    "stargazerCount": 1575,
+    "stargazerCount": 1586,
     "status": "",
     "url": "https://github.com/hackrdotsh/ghostty-shaders"
   },
   "hashcat/hashcat": {
     "description": "World's fastest and most advanced password recovery utility",
     "isArchived": false,
-    "pushedAt": "2026-11-14T18:35:15Z",
-    "stargazerCount": 27350,
+    "pushedAt": "2026-12-01T09:59:47Z",
+    "stargazerCount": 27449,
     "status": "🔥",
     "url": "https://github.com/hashcat/hashcat"
   },
@@ -1981,16 +1989,16 @@
   "henrygd/beszel": {
     "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T02:11:24Z",
-    "stargazerCount": 27350,
+    "pushedAt": "2026-11-29T02:11:27Z",
+    "stargazerCount": 27768,
     "status": "🔥",
     "url": "https://github.com/henrygd/beszel"
   },
   "herdrdev/herdr": {
     "description": "the runtime your coding agents live on",
     "isArchived": false,
-    "pushedAt": "2026-11-07T12:32:55Z",
-    "stargazerCount": 51015,
+    "pushedAt": "2026-12-01T09:53:58Z",
+    "stargazerCount": 53779,
     "status": "🔥",
     "url": "https://github.com/herdrdev/herdr"
   },
@@ -1998,15 +2006,15 @@
     "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
     "isArchived": false,
     "pushedAt": "2026-11-15T00:55:20Z",
-    "stargazerCount": 18773,
-    "status": "🔥",
+    "stargazerCount": 24609,
+    "status": "",
     "url": "https://github.com/heydamir/unslop"
   },
   "hitrov/oci-arm-host-capacity": {
     "description": "This script allows to bypass Oracle Cloud Infrastructure 'Out of host capacity' error immediately when additional OCI capacity will appear in your Home Region / Availability domain.",
     "isArchived": true,
     "pushedAt": "2024-08-13T15:32:17Z",
-    "stargazerCount": 1310,
+    "stargazerCount": 1308,
     "status": "📦",
     "url": "https://github.com/hitrov/oci-arm-host-capacity"
   },
@@ -2014,15 +2022,15 @@
     "description": "An icon taskbar for the Gnome Shell. This extension moves the dash into the gnome main panel so that the application launchers and system tray are combined into a single panel, similar to that found in KDE Plasma and Windows 7+. A separate dock is no longer needed for easy access to running and favorited applications.",
     "isArchived": false,
     "pushedAt": "2026-10-12T03:19:31Z",
-    "stargazerCount": 4482,
+    "stargazerCount": 4484,
     "status": "",
     "url": "https://github.com/home-sweet-gnome/dash-to-panel"
   },
   "homeassistant-ai/ha-mcp": {
     "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:29:34Z",
-    "stargazerCount": 7837,
+    "pushedAt": "2026-12-01T10:36:16Z",
+    "stargazerCount": 8209,
     "status": "🔥",
     "url": "https://github.com/homeassistant-ai/ha-mcp"
   },
@@ -2045,8 +2053,8 @@
   "hrkfdn/ncspot": {
     "description": "Cross-platform ncurses Spotify client written in Rust, inspired by ncmpc and the likes.",
     "isArchived": false,
-    "pushedAt": "2026-11-09T07:53:32Z",
-    "stargazerCount": 6817,
+    "pushedAt": "2026-11-30T09:14:42Z",
+    "stargazerCount": 6822,
     "status": "🔥",
     "url": "https://github.com/hrkfdn/ncspot"
   },
@@ -2054,15 +2062,15 @@
     "description": "🐳 filebrowser inside Docker container",
     "isArchived": false,
     "pushedAt": "2026-07-28T01:14:36Z",
-    "stargazerCount": 444,
+    "stargazerCount": 445,
     "status": "",
     "url": "https://github.com/hurlenko/filebrowser-docker"
   },
   "hydralauncher/hydra": {
     "description": "Hydra Launcher is an open-source gaming platform created to be the single tool that you need",
     "isArchived": false,
-    "pushedAt": "2026-11-14T22:49:42Z",
-    "stargazerCount": 17726,
+    "pushedAt": "2026-11-30T10:22:17Z",
+    "stargazerCount": 17929,
     "status": "🔥",
     "url": "https://github.com/hydralauncher/hydra"
   },
@@ -2070,7 +2078,7 @@
     "description": "Awesome list for Hyprland [maintainer=@yavko]",
     "isArchived": false,
     "pushedAt": "2026-10-30T15:02:48Z",
-    "stargazerCount": 5396,
+    "stargazerCount": 5416,
     "status": "",
     "url": "https://github.com/hyprland-community/awesome-hyprland"
   },
@@ -2078,15 +2086,15 @@
     "description": "CVE-2026-109618/109619 — 5 RCE chains + detection rules (Suricata, Sigma, ModSecurity). PHP session.upload_progress pre-auth exploit research.",
     "isArchived": false,
     "pushedAt": "2026-10-28T23:21:57Z",
-    "stargazerCount": 1968,
+    "stargazerCount": 1995,
     "status": "",
     "url": "https://github.com/ikow/php2shell-poc"
   },
   "immich-app/immich": {
     "description": "High performance self-hosted photo and video management solution.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T08:36:06Z",
-    "stargazerCount": 119215,
+    "pushedAt": "2026-12-01T12:51:38Z",
+    "stargazerCount": 120594,
     "status": "🔥",
     "url": "https://github.com/immich-app/immich"
   },
@@ -2094,15 +2102,15 @@
     "description": "An evolving how-to guide for securing a Linux server.",
     "isArchived": false,
     "pushedAt": "2026-09-07T20:43:13Z",
-    "stargazerCount": 32067,
+    "stargazerCount": 32118,
     "status": "",
     "url": "https://github.com/imthenachoman/How-To-Secure-A-Linux-Server"
   },
   "infinitary-labs/infinitary-apps": {
     "description": "Infinitary desktop and phone apps",
     "isArchived": false,
-    "pushedAt": "2026-11-23T05:31:23Z",
-    "stargazerCount": 9,
+    "pushedAt": "2026-12-01T12:29:34Z",
+    "stargazerCount": 437,
     "status": "🔥",
     "url": "https://github.com/infinitary-labs/infinitary-apps"
   },
@@ -2110,7 +2118,7 @@
     "description": "Bjorn is a powerful network scanning and offensive security tool for the Raspberry Pi with a 2.13-inch e-Paper HAT. It discovers network targets, identifies open ports, exposed services, and potential vulnerabilities. Bjorn can perform brute force attacks, file stealing, host zombification, and supports custom attack scripts.",
     "isArchived": false,
     "pushedAt": "2026-07-20T13:09:12Z",
-    "stargazerCount": 6384,
+    "stargazerCount": 6410,
     "status": "",
     "url": "https://github.com/infinition/Bjorn"
   },
@@ -2118,32 +2126,32 @@
     "description": "A list of web application security",
     "isArchived": false,
     "pushedAt": "2026-10-29T01:57:45Z",
-    "stargazerCount": 7355,
+    "stargazerCount": 7375,
     "status": "",
     "url": "https://github.com/infoslack/awesome-web-hacking"
   },
   "intro-skipper/intro-skipper": {
     "description": "Automatically detect and skip intro/credit sequences in Jellyfin",
     "isArchived": false,
-    "pushedAt": "2026-11-14T09:05:34Z",
-    "stargazerCount": 2924,
+    "pushedAt": "2026-12-01T00:47:07Z",
+    "stargazerCount": 2980,
     "status": "🔥",
     "url": "https://github.com/intro-skipper/intro-skipper"
   },
   "iptv-org/iptv": {
     "description": "Collection of publicly available IPTV channels from all over the world",
     "isArchived": false,
-    "pushedAt": "2026-11-15T00:12:47Z",
-    "stargazerCount": 144039,
+    "pushedAt": "2026-12-01T12:24:26Z",
+    "stargazerCount": 145013,
     "status": "🔥",
     "url": "https://github.com/iptv-org/iptv"
   },
   "ironicbadger/pms-wiki": {
     "description": "The aim is to share knowledge and information about building an open-source media server.",
     "isArchived": false,
-    "pushedAt": "2026-07-09T14:30:53Z",
+    "pushedAt": "2026-11-30T20:14:29Z",
     "stargazerCount": 543,
-    "status": "",
+    "status": "🔥",
     "url": "https://github.com/ironicbadger/pms-wiki"
   },
   "itzmeanjan/twiz": {
@@ -2158,24 +2166,24 @@
     "description": "Mirror your github repositories to your gitea server",
     "isArchived": false,
     "pushedAt": "2026-07-16T20:22:16Z",
-    "stargazerCount": 228,
+    "stargazerCount": 229,
     "status": "",
     "url": "https://github.com/jaedle/mirror-to-gitea"
   },
   "jamiepine/voicebox": {
     "description": "The open-source AI voice studio. Clone, dictate, create.",
     "isArchived": false,
-    "pushedAt": "2026-10-07T01:17:58Z",
-    "stargazerCount": 60652,
-    "status": "",
+    "pushedAt": "2026-12-01T12:39:55Z",
+    "stargazerCount": 61633,
+    "status": "🔥",
     "url": "https://github.com/jamiepine/voicebox"
   },
   "janeczku/calibre-web": {
     "description": ":books: Web app for browsing, reading and downloading eBooks stored in a Calibre database",
     "isArchived": false,
-    "pushedAt": "2026-10-10T05:40:20Z",
-    "stargazerCount": 18561,
-    "status": "",
+    "pushedAt": "2026-11-29T14:21:49Z",
+    "stargazerCount": 18638,
+    "status": "🔥",
     "url": "https://github.com/janeczku/calibre-web"
   },
   "jart/hiptext": {
@@ -2190,15 +2198,15 @@
     "description": "(⌐■_■) - Raspberry Pi instrumenting Bettercap for Wi-Fi pwning.",
     "isArchived": false,
     "pushedAt": "2026-09-28T06:04:40Z",
-    "stargazerCount": 3003,
+    "stargazerCount": 3038,
     "status": "",
     "url": "https://github.com/jayofelony/pwnagotchi"
   },
   "jellyfin/jellyfin": {
     "description": "The Free Software Media System - Server Backend & API",
     "isArchived": false,
-    "pushedAt": "2026-11-14T23:52:25Z",
-    "stargazerCount": 59376,
+    "pushedAt": "2026-12-01T09:08:24Z",
+    "stargazerCount": 59963,
     "status": "🔥",
     "url": "https://github.com/jellyfin/jellyfin"
   },
@@ -2206,23 +2214,23 @@
     "description": "The lazier way to manage everything docker",
     "isArchived": false,
     "pushedAt": "2026-11-15T00:20:12Z",
-    "stargazerCount": 53332,
-    "status": "🔥",
+    "stargazerCount": 53499,
+    "status": "",
     "url": "https://github.com/jesseduffield/lazydocker"
   },
   "jesseduffield/lazygit": {
     "description": "simple terminal UI for git commands",
     "isArchived": false,
-    "pushedAt": "2026-11-15T00:20:02Z",
-    "stargazerCount": 83900,
+    "pushedAt": "2026-12-01T10:10:08Z",
+    "stargazerCount": 84219,
     "status": "🔥",
     "url": "https://github.com/jesseduffield/lazygit"
   },
   "jhuckaby/Cronicle": {
     "description": "A simple, distributed task scheduler and runner with a web based UI.",
     "isArchived": false,
-    "pushedAt": "2026-11-13T22:09:07Z",
-    "stargazerCount": 5878,
+    "pushedAt": "2026-11-28T18:25:47Z",
+    "stargazerCount": 5884,
     "status": "🔥",
     "url": "https://github.com/jhuckaby/Cronicle"
   },
@@ -2230,7 +2238,7 @@
     "description": "A board replacement for the classic Casio F-91W wristwatch",
     "isArchived": false,
     "pushedAt": "2026-10-18T09:37:54Z",
-    "stargazerCount": 2113,
+    "stargazerCount": 2119,
     "status": "",
     "url": "https://github.com/joeycastillo/Sensor-Watch"
   },
@@ -2238,7 +2246,7 @@
     "description": "⚠️ Browser fingerprinting via favicon!",
     "isArchived": true,
     "pushedAt": "2025-11-18T09:17:49Z",
-    "stargazerCount": 7389,
+    "stargazerCount": 7393,
     "status": "📦",
     "url": "https://github.com/jonasstrehle/supercookie"
   },
@@ -2246,15 +2254,15 @@
     "description": "DayZ Private Server",
     "isArchived": true,
     "pushedAt": "2017-06-27T13:03:40Z",
-    "stargazerCount": 96,
+    "stargazerCount": 97,
     "status": "📦",
     "url": "https://github.com/jonrainier/DayZ-Private-Server"
   },
   "jordond/jolt": {
     "description": "⚡️A terminal-based battery and energy monitor for macOS and Linux.",
     "isArchived": false,
-    "pushedAt": "2026-11-13T23:22:04Z",
-    "stargazerCount": 574,
+    "pushedAt": "2026-11-27T13:41:10Z",
+    "stargazerCount": 578,
     "status": "🔥",
     "url": "https://github.com/jordond/jolt"
   },
@@ -2269,16 +2277,16 @@
   "juanfont/headscale": {
     "description": "An open source, self-hosted implementation of the Tailscale control server",
     "isArchived": false,
-    "pushedAt": "2026-11-14T04:39:48Z",
-    "stargazerCount": 45713,
+    "pushedAt": "2026-12-01T12:31:51Z",
+    "stargazerCount": 46304,
     "status": "🔥",
     "url": "https://github.com/juanfont/headscale"
   },
   "junegunn/fzf": {
     "description": ":cherry_blossom: A command-line fuzzy finder",
     "isArchived": false,
-    "pushedAt": "2026-11-12T01:51:46Z",
-    "stargazerCount": 84206,
+    "pushedAt": "2026-12-01T05:07:35Z",
+    "stargazerCount": 84695,
     "status": "🔥",
     "url": "https://github.com/junegunn/fzf"
   },
@@ -2286,23 +2294,23 @@
     "description": "A complete computer science study plan to become a software engineer.",
     "isArchived": false,
     "pushedAt": "2026-11-07T16:03:02Z",
-    "stargazerCount": 364375,
-    "status": "🔥",
+    "stargazerCount": 365265,
+    "status": "",
     "url": "https://github.com/jwasham/coding-interview-university"
   },
   "jystervinou/free-mobile-filtres-demarchage": {
     "description": "Free Mobile Filtres Démarchage",
     "isArchived": false,
-    "pushedAt": "2025-06-02T22:54:15Z",
+    "pushedAt": "2026-11-21T22:45:46Z",
     "stargazerCount": 9,
-    "status": "💤",
+    "status": "",
     "url": "https://github.com/jystervinou/free-mobile-filtres-demarchage"
   },
   "k4yt3x/video2x": {
     "description": "A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018.",
     "isArchived": false,
     "pushedAt": "2026-03-07T15:39:42Z",
-    "stargazerCount": 22738,
+    "stargazerCount": 22966,
     "status": "",
     "url": "https://github.com/k4yt3x/video2x"
   },
@@ -2310,23 +2318,23 @@
     "description": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
     "isArchived": false,
     "pushedAt": "2026-11-13T16:32:36Z",
-    "stargazerCount": 6932,
-    "status": "🔥",
+    "stargazerCount": 8244,
+    "status": "",
     "url": "https://github.com/kaankiziltug/logo-design-skill"
   },
   "kahun/awesome-sysadmin": {
     "description": "A curated list of amazingly awesome open source sysadmin resources inspired by Awesome PHP.",
     "isArchived": false,
     "pushedAt": "2024-03-26T23:45:17Z",
-    "stargazerCount": 24356,
+    "stargazerCount": 24364,
     "status": "💤",
     "url": "https://github.com/kahun/awesome-sysadmin"
   },
   "karlomikus/bar-assistant": {
     "description": "Bar assistant is a all-in-one solution for managing your home bar",
     "isArchived": false,
-    "pushedAt": "2026-11-14T18:19:01Z",
-    "stargazerCount": 1119,
+    "pushedAt": "2026-11-29T18:42:00Z",
+    "stargazerCount": 1122,
     "status": "🔥",
     "url": "https://github.com/karlomikus/bar-assistant"
   },
@@ -2334,7 +2342,7 @@
     "description": "Free cross-platform password manager compatible with KeePass",
     "isArchived": false,
     "pushedAt": "2026-05-08T03:29:03Z",
-    "stargazerCount": 13039,
+    "stargazerCount": 13046,
     "status": "",
     "url": "https://github.com/keeweb/keeweb"
   },
@@ -2342,7 +2350,7 @@
     "description": "The best way to write secure and reliable applications. Write nothing; deploy nowhere.",
     "isArchived": false,
     "pushedAt": "2024-08-07T03:19:12Z",
-    "stargazerCount": 66057,
+    "stargazerCount": 66243,
     "status": "💤",
     "url": "https://github.com/kelseyhightower/nocode"
   },
@@ -2350,7 +2358,7 @@
     "description": "Rick Astley invades your terminal.",
     "isArchived": false,
     "pushedAt": "2023-10-21T21:18:53Z",
-    "stargazerCount": 1449,
+    "stargazerCount": 1450,
     "status": "💤",
     "url": "https://github.com/keroserene/rickrollrc"
   },
@@ -2358,15 +2366,15 @@
     "description": "Website for the 512 KB Club",
     "isArchived": true,
     "pushedAt": "2026-03-08T16:27:41Z",
-    "stargazerCount": 608,
+    "stargazerCount": 606,
     "status": "📦",
     "url": "https://github.com/kevquirk/512kb.club"
   },
   "keylase/nvidia-patch": {
     "description": " This patch removes restriction on maximum number of simultaneous NVENC video encoding sessions imposed by Nvidia to consumer-grade GPUs.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T02:03:46Z",
-    "stargazerCount": 4899,
+    "pushedAt": "2026-11-27T07:25:37Z",
+    "stargazerCount": 4913,
     "status": "🔥",
     "url": "https://github.com/keylase/nvidia-patch"
   },
@@ -2374,71 +2382,71 @@
     "description": "Email OSINT & Password breach hunting tool, locally or using premium services. Supports chasing down related email",
     "isArchived": false,
     "pushedAt": "2023-08-15T10:50:34Z",
-    "stargazerCount": 5384,
+    "stargazerCount": 5400,
     "status": "💤",
     "url": "https://github.com/khast3x/h8mail"
   },
   "koala73/worldmonitor": {
-    "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
+    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T01:46:41Z",
-    "stargazerCount": 90653,
+    "pushedAt": "2026-12-01T12:52:14Z",
+    "stargazerCount": 91390,
     "status": "🔥",
     "url": "https://github.com/koala73/worldmonitor"
   },
   "koalaman/shellcheck": {
     "description": "ShellCheck, a static analysis tool for shell scripts",
     "isArchived": false,
-    "pushedAt": "2026-11-09T01:29:53Z",
-    "stargazerCount": 40345,
+    "pushedAt": "2026-12-01T04:40:32Z",
+    "stargazerCount": 40411,
     "status": "🔥",
     "url": "https://github.com/koalaman/shellcheck"
   },
   "kunchenguid/axi": {
     "description": "Design principles for agent ergonomics. Higher accuracy with lower token cost than both MCP and regular CLI.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T16:38:39Z",
-    "stargazerCount": 2299,
+    "pushedAt": "2026-11-28T16:33:55Z",
+    "stargazerCount": 2339,
     "status": "🔥",
     "url": "https://github.com/kunchenguid/axi"
   },
   "kunchenguid/backpass": {
     "description": "You don't write AGENTS.md. You train it with gradient descent.",
     "isArchived": false,
-    "pushedAt": "2026-11-02T14:55:49Z",
-    "stargazerCount": 1512,
-    "status": "",
+    "pushedAt": "2026-11-28T14:46:50Z",
+    "stargazerCount": 1539,
+    "status": "🔥",
     "url": "https://github.com/kunchenguid/backpass"
   },
   "kunchenguid/firstmate": {
     "description": "Talk to one agent. Ship with a crew.",
     "isArchived": false,
-    "pushedAt": "2026-11-13T11:46:35Z",
-    "stargazerCount": 8879,
+    "pushedAt": "2026-11-30T23:18:03Z",
+    "stargazerCount": 9232,
     "status": "🔥",
     "url": "https://github.com/kunchenguid/firstmate"
   },
   "kunchenguid/gnhf": {
     "description": "Before I go to bed, I tell my agents: good night, have fun",
     "isArchived": false,
-    "pushedAt": "2026-11-03T14:48:15Z",
-    "stargazerCount": 4278,
+    "pushedAt": "2026-11-17T14:41:42Z",
+    "stargazerCount": 4332,
     "status": "",
     "url": "https://github.com/kunchenguid/gnhf"
   },
   "kunchenguid/lavish-axi": {
     "description": "HTML is the new markdown. Lavish is the new editor for your HTML artifacts.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T03:43:08Z",
-    "stargazerCount": 4578,
+    "pushedAt": "2026-11-29T15:35:50Z",
+    "stargazerCount": 4697,
     "status": "🔥",
     "url": "https://github.com/kunchenguid/lavish-axi"
   },
   "kunchenguid/no-mistakes": {
     "description": "git push no-mistakes",
     "isArchived": false,
-    "pushedAt": "2026-11-14T22:01:39Z",
-    "stargazerCount": 9217,
+    "pushedAt": "2026-11-30T10:01:53Z",
+    "stargazerCount": 9313,
     "status": "🔥",
     "url": "https://github.com/kunchenguid/no-mistakes"
   },
@@ -2446,7 +2454,7 @@
     "description": "Animal Crossing: New Horizons save editor",
     "isArchived": false,
     "pushedAt": "2026-05-23T22:18:58Z",
-    "stargazerCount": 1260,
+    "stargazerCount": 1263,
     "status": "",
     "url": "https://github.com/kwsch/NHSE"
   },
@@ -2454,23 +2462,23 @@
     "description": "Python 3 script to dump/scrape/extract company employees from LinkedIn API",
     "isArchived": false,
     "pushedAt": "2026-08-21T09:58:39Z",
-    "stargazerCount": 625,
+    "stargazerCount": 624,
     "status": "",
     "url": "https://github.com/l4rm4nd/LinkedInDumper"
   },
   "latent-spaces/brag": {
     "description": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.",
     "isArchived": false,
-    "pushedAt": "2026-10-23T21:18:13Z",
-    "stargazerCount": 21524,
+    "pushedAt": "2026-11-15T17:07:46Z",
+    "stargazerCount": 23061,
     "status": "",
     "url": "https://github.com/latent-spaces/brag"
   },
   "liketrek/TREK": {
     "description": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T22:29:45Z",
-    "stargazerCount": 15553,
+    "pushedAt": "2026-12-01T12:52:47Z",
+    "stargazerCount": 16070,
     "status": "🔥",
     "url": "https://github.com/liketrek/TREK"
   },
@@ -2478,31 +2486,31 @@
     "description": "Copy playlists and liked music from Spotify to YTMusic",
     "isArchived": false,
     "pushedAt": "2026-04-13T19:32:08Z",
-    "stargazerCount": 4586,
+    "stargazerCount": 4583,
     "status": "",
     "url": "https://github.com/linsomniac/spotify_to_ytmusic"
   },
   "linux-surface/linux-surface": {
     "description": "Linux Kernel for Surface Devices",
     "isArchived": false,
-    "pushedAt": "2026-11-13T22:07:09Z",
-    "stargazerCount": 7908,
+    "pushedAt": "2026-12-01T09:25:38Z",
+    "stargazerCount": 7957,
     "status": "🔥",
     "url": "https://github.com/linux-surface/linux-surface"
   },
   "lissy93/web-check": {
     "description": "🕵️‍♂️ All-in-one OSINT tool for analysing any website",
     "isArchived": false,
-    "pushedAt": "2026-11-13T21:33:20Z",
-    "stargazerCount": 35515,
+    "pushedAt": "2026-12-01T03:29:34Z",
+    "stargazerCount": 35691,
     "status": "🔥",
     "url": "https://github.com/lissy93/web-check"
   },
   "logseq/logseq": {
     "description": "A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
     "isArchived": false,
-    "pushedAt": "2026-11-15T02:36:53Z",
-    "stargazerCount": 45594,
+    "pushedAt": "2026-12-01T12:54:00Z",
+    "stargazerCount": 45767,
     "status": "🔥",
     "url": "https://github.com/logseq/logseq"
   },
@@ -2510,15 +2518,15 @@
     "description": "Touitomamout is an easy way to synchronize your Twitter's tweets 🦤 to Mastodon 🦣 and Bluesky post ☁️ (also known as Twitter to Mastodon & Bluesky crossposter)",
     "isArchived": true,
     "pushedAt": "2025-01-19T20:21:47Z",
-    "stargazerCount": 252,
+    "stargazerCount": 250,
     "status": "📦",
     "url": "https://github.com/louisgrasset/touitomamout"
   },
   "louislam/uptime-kuma": {
     "description": "A fancy self-hosted monitoring tool",
     "isArchived": false,
-    "pushedAt": "2026-11-15T00:04:55Z",
-    "stargazerCount": 94289,
+    "pushedAt": "2026-12-01T07:07:12Z",
+    "stargazerCount": 95085,
     "status": "🔥",
     "url": "https://github.com/louislam/uptime-kuma"
   },
@@ -2526,23 +2534,23 @@
     "description": "📊 An infographics generator with 30+ plugins and 300+ options to display stats about your GitHub account and render them as SVG, Markdown, PDF or JSON!",
     "isArchived": false,
     "pushedAt": "2026-05-29T21:41:23Z",
-    "stargazerCount": 17408,
+    "stargazerCount": 17499,
     "status": "",
     "url": "https://github.com/lowlighter/metrics"
   },
   "lutris/lutris": {
     "description": "Lutris desktop client",
     "isArchived": false,
-    "pushedAt": "2026-11-14T14:54:13Z",
-    "stargazerCount": 10389,
+    "pushedAt": "2026-11-30T21:28:57Z",
+    "stargazerCount": 10432,
     "status": "🔥",
     "url": "https://github.com/lutris/lutris"
   },
   "m1k1o/neko": {
     "description": "A self hosted virtual browser that runs in docker and uses WebRTC.",
     "isArchived": false,
-    "pushedAt": "2026-11-13T22:09:11Z",
-    "stargazerCount": 22679,
+    "pushedAt": "2026-12-01T10:37:36Z",
+    "stargazerCount": 22739,
     "status": "🔥",
     "url": "https://github.com/m1k1o/neko"
   },
@@ -2558,7 +2566,7 @@
     "description": "An attempt to decode the Digital Covid Certificate (signed by the french app TousAntiCovid) - For Educational Purposes Only",
     "isArchived": false,
     "pushedAt": "2021-12-02T13:35:06Z",
-    "stargazerCount": 28,
+    "stargazerCount": 29,
     "status": "💤",
     "url": "https://github.com/manekinekko/digital-covid-certificate-decoder"
   },
@@ -2582,55 +2590,55 @@
     "description": "High Performance Minecraft Map Renderer.",
     "isArchived": false,
     "pushedAt": "2024-04-25T16:09:42Z",
-    "stargazerCount": 644,
+    "stargazerCount": 645,
     "status": "💤",
     "url": "https://github.com/mapcrafter/mapcrafter"
   },
   "marcrobledo/savegame-editors": {
     "description": "A compilation of console savegame editors made with HTML5 technologies.",
     "isArchived": false,
-    "pushedAt": "2026-09-13T14:21:46Z",
-    "stargazerCount": 1342,
-    "status": "",
+    "pushedAt": "2026-11-30T12:03:54Z",
+    "stargazerCount": 1348,
+    "status": "🔥",
     "url": "https://github.com/marcrobledo/savegame-editors"
   },
   "massgravel/Microsoft-Activation-Scripts": {
     "description": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
     "isArchived": false,
     "pushedAt": "2026-11-11T14:30:12Z",
-    "stargazerCount": 199328,
-    "status": "🔥",
+    "stargazerCount": 201661,
+    "status": "",
     "url": "https://github.com/massgravel/Microsoft-Activation-Scripts"
   },
   "mastodon/mastodon": {
     "description": "Your self-hosted, globally interconnected microblogging community",
     "isArchived": false,
-    "pushedAt": "2026-11-14T22:16:06Z",
-    "stargazerCount": 50615,
+    "pushedAt": "2026-12-01T12:55:29Z",
+    "stargazerCount": 50622,
     "status": "🔥",
     "url": "https://github.com/mastodon/mastodon"
   },
   "matchai/awesome-pinned-gists": {
     "description": "📌✨ A collection of awesome dynamic pinned gists for GitHub",
     "isArchived": false,
-    "pushedAt": "2025-08-05T04:12:43Z",
+    "pushedAt": "2026-11-16T04:13:51Z",
     "stargazerCount": 2123,
-    "status": "💤",
+    "status": "",
     "url": "https://github.com/matchai/awesome-pinned-gists"
   },
   "matt8707/hass-config": {
     "description": "✨ A different take on designing a Lovelace UI (Dashboard)",
     "isArchived": false,
     "pushedAt": "2024-08-13T14:01:16Z",
-    "stargazerCount": 5212,
+    "stargazerCount": 5210,
     "status": "💤",
     "url": "https://github.com/matt8707/hass-config"
   },
   "mattpocock/skills": {
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
     "isArchived": false,
-    "pushedAt": "2026-11-13T12:30:31Z",
-    "stargazerCount": 324552,
+    "pushedAt": "2026-11-30T22:42:24Z",
+    "stargazerCount": 336813,
     "status": "🔥",
     "url": "https://github.com/mattpocock/skills"
   },
@@ -2638,7 +2646,7 @@
     "description": "An informational website about why you should ask questions directly instead of asking to ask",
     "isArchived": false,
     "pushedAt": "2026-01-19T18:46:53Z",
-    "stargazerCount": 516,
+    "stargazerCount": 517,
     "status": "",
     "url": "https://github.com/maunium/dontasktoask.com"
   },
@@ -2646,7 +2654,7 @@
     "description": "Web path scanner",
     "isArchived": false,
     "pushedAt": "2026-11-05T09:46:11Z",
-    "stargazerCount": 15077,
+    "stargazerCount": 15136,
     "status": "",
     "url": "https://github.com/maurosoria/dirsearch"
   },
@@ -2654,23 +2662,23 @@
     "description": "The personal finance app for everyone",
     "isArchived": true,
     "pushedAt": "2025-07-24T22:20:44Z",
-    "stargazerCount": 54189,
+    "stargazerCount": 54177,
     "status": "📦",
     "url": "https://github.com/maybe-finance/maybe"
   },
   "mbround18/valheim-docker": {
     "description": "Valheim Docker powered by Odin. The Valheim dedicated gameserver manager which is designed with resiliency in mind by providing automatic updates, world backup support, and a user friendly cli interface. ",
     "isArchived": false,
-    "pushedAt": "2026-11-14T23:33:35Z",
-    "stargazerCount": 859,
+    "pushedAt": "2026-11-30T20:15:49Z",
+    "stargazerCount": 858,
     "status": "🔥",
     "url": "https://github.com/mbround18/valheim-docker"
   },
   "mealie-recipes/mealie": {
     "description": "Mealie is a self hosted recipe manager and meal planner with a RestAPI backend and a reactive frontend application built in Vue for a pleasant user experience for the whole family. Easily add recipes into your database by providing the url and mealie will automatically import the relevant data or add a family recipe with the UI editor",
     "isArchived": false,
-    "pushedAt": "2026-11-15T02:33:09Z",
-    "stargazerCount": 13897,
+    "pushedAt": "2026-12-01T12:01:31Z",
+    "stargazerCount": 14063,
     "status": "🔥",
     "url": "https://github.com/mealie-recipes/mealie"
   },
@@ -2678,7 +2686,7 @@
     "description": "holehe allows you to check if the mail is used on different sites like twitter, instagram and will retrieve information on sites with the forgotten password function.",
     "isArchived": false,
     "pushedAt": "2024-09-10T20:24:32Z",
-    "stargazerCount": 15658,
+    "stargazerCount": 15820,
     "status": "💤",
     "url": "https://github.com/megadose/holehe"
   },
@@ -2686,7 +2694,7 @@
     "description": "ignorant allows you to check if a phone number is used on different sites like snapchat, instagram.",
     "isArchived": false,
     "pushedAt": "2024-07-27T06:11:44Z",
-    "stargazerCount": 2166,
+    "stargazerCount": 2187,
     "status": "💤",
     "url": "https://github.com/megadose/ignorant"
   },
@@ -2694,15 +2702,15 @@
     "description": "Toutatis is a tool that allows you to extract information from instagrams accounts such as e-mails, phone numbers and more",
     "isArchived": false,
     "pushedAt": "2024-12-05T21:46:49Z",
-    "stargazerCount": 4448,
+    "stargazerCount": 4491,
     "status": "💤",
     "url": "https://github.com/megadose/toutatis"
   },
   "metabrainz/picard": {
     "description": "Picard is a cross-platform music tagger powered by the MusicBrainz database",
     "isArchived": false,
-    "pushedAt": "2026-11-14T18:13:56Z",
-    "stargazerCount": 5373,
+    "pushedAt": "2026-12-01T12:28:19Z",
+    "stargazerCount": 5420,
     "status": "🔥",
     "url": "https://github.com/metabrainz/picard"
   },
@@ -2710,23 +2718,23 @@
     "description": "The Google Drive/OneDrive/etc alternative using Telegram API",
     "isArchived": true,
     "pushedAt": "2023-10-18T03:13:32Z",
-    "stargazerCount": 2036,
+    "stargazerCount": 2034,
     "status": "📦",
     "url": "https://github.com/mgilangjanuar/teledrive"
   },
   "mickael-kerjean/filestash": {
     "description": ":file_folder: Universal File Management Platform (for humans and agents)",
     "isArchived": false,
-    "pushedAt": "2026-11-13T12:22:09Z",
-    "stargazerCount": 14906,
+    "pushedAt": "2026-11-27T14:41:17Z",
+    "stargazerCount": 14943,
     "status": "🔥",
     "url": "https://github.com/mickael-kerjean/filestash"
   },
   "microsoft/WSL": {
     "description": "Windows Subsystem for Linux",
     "isArchived": false,
-    "pushedAt": "2026-11-14T00:12:45Z",
-    "stargazerCount": 34388,
+    "pushedAt": "2026-12-01T08:03:02Z",
+    "stargazerCount": 34512,
     "status": "🔥",
     "url": "https://github.com/microsoft/WSL"
   },
@@ -2734,7 +2742,7 @@
     "description": "🎮   Step-by-step instructions on how to recreate Amiibo cards for Animal Crossing: New Horizons. For educational purposes only. Series 5 data uploaded.",
     "isArchived": false,
     "pushedAt": "2026-06-28T10:52:02Z",
-    "stargazerCount": 990,
+    "stargazerCount": 991,
     "status": "",
     "url": "https://github.com/miffycs/Animal-Crossing-Amiibo"
   },
@@ -2742,95 +2750,95 @@
     "description": "Custom regex filter list for use with Pi-hole.",
     "isArchived": false,
     "pushedAt": "2024-04-27T00:47:02Z",
-    "stargazerCount": 1371,
+    "stargazerCount": 1370,
     "status": "💤",
     "url": "https://github.com/mmotti/pihole-regex"
   },
   "mod-playerbots/mod-playerbots": {
     "description": "AzerothCore Playerbots Module",
     "isArchived": false,
-    "pushedAt": "2026-11-15T00:15:15Z",
-    "stargazerCount": 1225,
+    "pushedAt": "2026-11-30T18:38:26Z",
+    "stargazerCount": 1240,
     "status": "🔥",
     "url": "https://github.com/mod-playerbots/mod-playerbots"
   },
   "mollyim/mollyim-android": {
     "description": "Enhanced and security-focused fork of Signal.",
     "isArchived": false,
-    "pushedAt": "2026-11-13T22:10:18Z",
-    "stargazerCount": 3834,
+    "pushedAt": "2026-12-01T12:08:25Z",
+    "stargazerCount": 3876,
     "status": "🔥",
     "url": "https://github.com/mollyim/mollyim-android"
   },
   "monochrome-music/monochrome": {
     "description": "Stream and download millions of Hi-Res FLACs, unreleased songs and music videos, all for free on Monochrome.",
     "isArchived": false,
-    "pushedAt": "2026-11-07T22:34:31Z",
-    "stargazerCount": 6965,
+    "pushedAt": "2026-11-26T10:00:26Z",
+    "stargazerCount": 7105,
     "status": "🔥",
     "url": "https://github.com/monochrome-music/monochrome"
   },
   "morluto/rea": {
     "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:44:23Z",
-    "stargazerCount": 460128,
+    "pushedAt": "2026-12-01T12:56:02Z",
+    "stargazerCount": 485550,
     "status": "🔥",
     "url": "https://github.com/morluto/rea"
   },
   "mornyeapp/Mornye": {
     "description": "Mobile music utility built with Flutter and Rust. High-quality audio management for your personal library. open source, no ads, no subscription.",
     "isArchived": false,
-    "pushedAt": "2026-11-07T12:12:34Z",
-    "stargazerCount": 7938,
+    "pushedAt": "2026-12-01T09:08:31Z",
+    "stargazerCount": 8339,
     "status": "🔥",
     "url": "https://github.com/mornyeapp/Mornye"
   },
   "mostafa-wahied/portracker": {
     "description": "An open source, self-hosted, real-time port monitoring and discovery tool.",
     "isArchived": false,
-    "pushedAt": "2026-11-12T02:09:12Z",
-    "stargazerCount": 2518,
-    "status": "🔥",
+    "pushedAt": "2026-11-16T04:13:30Z",
+    "stargazerCount": 2536,
+    "status": "",
     "url": "https://github.com/mostafa-wahied/portracker"
   },
   "motioneye-project/motioneye": {
     "description": "A web frontend for the motion daemon.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T15:18:37Z",
-    "stargazerCount": 4724,
+    "pushedAt": "2026-11-30T21:09:30Z",
+    "stargazerCount": 4734,
     "status": "🔥",
     "url": "https://github.com/motioneye-project/motioneye"
   },
   "movim/movim": {
     "description": "Movim - Decentralized social platform",
     "isArchived": false,
-    "pushedAt": "2026-11-12T08:16:59Z",
-    "stargazerCount": 2077,
+    "pushedAt": "2026-11-26T20:57:31Z",
+    "stargazerCount": 2083,
     "status": "🔥",
     "url": "https://github.com/movim/movim"
   },
   "mserajnik/tortoise-deploy": {
     "description": "A Docker setup for Tortoise-WoW with prebuilt images for multiple variants",
     "isArchived": false,
-    "pushedAt": "2026-11-13T20:39:18Z",
+    "pushedAt": "2026-11-30T13:44:47Z",
     "stargazerCount": 25,
     "status": "🔥",
     "url": "https://github.com/mserajnik/tortoise-deploy"
   },
   "mtlynch/picoshare": {
-    "description": "A minimalist, easy-to-host service for sharing images and other files",
-    "isArchived": false,
-    "pushedAt": "2026-11-13T15:57:48Z",
-    "stargazerCount": 3069,
-    "status": "🔥",
+    "description": "MOVED: https://codefloe.com/mtlynch/picoshare",
+    "isArchived": true,
+    "pushedAt": "2026-11-16T23:54:06Z",
+    "stargazerCount": 3064,
+    "status": "📦",
     "url": "https://github.com/mtlynch/picoshare"
   },
   "muesli/duf": {
     "description": "Disk Usage/Free Utility - a better 'df' alternative",
     "isArchived": false,
-    "pushedAt": "2026-11-06T15:41:45Z",
-    "stargazerCount": 15385,
+    "pushedAt": "2026-11-15T09:26:20Z",
+    "stargazerCount": 15409,
     "status": "",
     "url": "https://github.com/muesli/duf"
   },
@@ -2838,7 +2846,7 @@
     "description": "A grid-based, modular dashboard built entirely from HTML, CSS, and JS with the ability to create your custom API integrations.",
     "isArchived": false,
     "pushedAt": "2026-11-05T14:38:14Z",
-    "stargazerCount": 685,
+    "stargazerCount": 702,
     "status": "",
     "url": "https://github.com/mult1v4c/hestia-core"
   },
@@ -2846,7 +2854,7 @@
     "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
     "isArchived": false,
     "pushedAt": "2026-04-20T10:05:04Z",
-    "stargazerCount": 233180,
+    "stargazerCount": 237689,
     "status": "",
     "url": "https://github.com/multica-ai/andrej-karpathy-skills"
   },
@@ -2854,15 +2862,15 @@
     "description": "CF-Hero is a reconnaissance tool that uses multiple data sources to discover the origin IP addresses of Cloudflare-protected web applications",
     "isArchived": false,
     "pushedAt": "2026-06-26T05:43:09Z",
-    "stargazerCount": 2658,
+    "stargazerCount": 2656,
     "status": "",
     "url": "https://github.com/musana/CF-Hero"
   },
   "mvt-project/mvt": {
     "description": "MVT (Mobile Verification Toolkit) helps with conducting forensics of mobile devices in order to find signs of a potential compromise.",
     "isArchived": false,
-    "pushedAt": "2026-11-10T00:20:45Z",
-    "stargazerCount": 16044,
+    "pushedAt": "2026-12-01T00:31:43Z",
+    "stargazerCount": 16257,
     "status": "🔥",
     "url": "https://github.com/mvt-project/mvt"
   },
@@ -2877,8 +2885,8 @@
   "n8n-io/n8n": {
     "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:21:09Z",
-    "stargazerCount": 210529,
+    "pushedAt": "2026-12-01T12:55:35Z",
+    "stargazerCount": 212715,
     "status": "🔥",
     "url": "https://github.com/n8n-io/n8n"
   },
@@ -2893,56 +2901,56 @@
   "navidrome/navidrome": {
     "description": "🎧 Your Personal Streaming Service ",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:14:36Z",
-    "stargazerCount": 24745,
+    "pushedAt": "2026-12-01T12:40:01Z",
+    "stargazerCount": 25100,
     "status": "🔥",
     "url": "https://github.com/navidrome/navidrome"
   },
   "nektos/act": {
     "description": "Run your GitHub Actions locally 🚀",
     "isArchived": false,
-    "pushedAt": "2026-11-14T05:41:11Z",
-    "stargazerCount": 72696,
+    "pushedAt": "2026-12-01T02:15:42Z",
+    "stargazerCount": 72846,
     "status": "🔥",
     "url": "https://github.com/nektos/act"
   },
   "netbirdio/netbird": {
     "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
     "isArchived": false,
-    "pushedAt": "2026-11-14T18:29:32Z",
-    "stargazerCount": 30999,
+    "pushedAt": "2026-12-01T12:24:31Z",
+    "stargazerCount": 31431,
     "status": "🔥",
     "url": "https://github.com/netbirdio/netbird"
   },
   "netbootxyz/netboot.xyz": {
     "description": "Your favorite operating systems in one place.  A network-based bootable operating system installer based on iPXE.",
     "isArchived": false,
-    "pushedAt": "2026-11-13T12:00:18Z",
-    "stargazerCount": 12623,
+    "pushedAt": "2026-11-30T19:13:20Z",
+    "stargazerCount": 12772,
     "status": "🔥",
     "url": "https://github.com/netbootxyz/netboot.xyz"
   },
   "netdata/netdata": {
-    "description": "The fastest path to AI-powered full stack observability, even for lean teams.",
+    "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
     "isArchived": false,
-    "pushedAt": "2026-11-15T00:14:44Z",
-    "stargazerCount": 81418,
+    "pushedAt": "2026-12-01T12:51:04Z",
+    "stargazerCount": 81724,
     "status": "🔥",
     "url": "https://github.com/netdata/netdata"
   },
   "nginx-proxy/nginx-proxy": {
     "description": "Automated Nginx Reverse Proxy for Docker",
     "isArchived": false,
-    "pushedAt": "2026-11-02T04:40:59Z",
-    "stargazerCount": 19942,
-    "status": "",
+    "pushedAt": "2026-11-30T07:28:24Z",
+    "stargazerCount": 19948,
+    "status": "🔥",
     "url": "https://github.com/nginx-proxy/nginx-proxy"
   },
   "nicholas-fedor/watchtower": {
     "description": "Automate Docker container image updates",
     "isArchived": false,
-    "pushedAt": "2026-11-15T01:51:03Z",
-    "stargazerCount": 4830,
+    "pushedAt": "2026-12-01T07:14:50Z",
+    "stargazerCount": 4924,
     "status": "🔥",
     "url": "https://github.com/nicholas-fedor/watchtower"
   },
@@ -2950,15 +2958,15 @@
     "description": "🔷 A script that generates a rofi menu that uses bluetoothctl to connect to bluetooth devices and display status info.",
     "isArchived": false,
     "pushedAt": "2025-04-14T18:01:05Z",
-    "stargazerCount": 624,
+    "stargazerCount": 622,
     "status": "💤",
     "url": "https://github.com/nickclyde/rofi-bluetooth"
   },
   "nicotsx/zerobyte": {
     "description": "Backup automation for self-hosters. Built on top of restic",
     "isArchived": false,
-    "pushedAt": "2026-11-15T02:02:52Z",
-    "stargazerCount": 7363,
+    "pushedAt": "2026-12-01T09:13:38Z",
+    "stargazerCount": 7441,
     "status": "🔥",
     "url": "https://github.com/nicotsx/zerobyte"
   },
@@ -2966,7 +2974,7 @@
     "description": "",
     "isArchived": false,
     "pushedAt": "2024-08-14T15:37:24Z",
-    "stargazerCount": 1614,
+    "stargazerCount": 1622,
     "status": "💤",
     "url": "https://github.com/nohello-net/site"
   },
@@ -2990,7 +2998,7 @@
     "description": "IaC for my Linux/Unix machines",
     "isArchived": true,
     "pushedAt": "2023-10-19T07:28:15Z",
-    "stargazerCount": 1462,
+    "stargazerCount": 1460,
     "status": "📦",
     "url": "https://github.com/notthebee/infra"
   },
@@ -2998,23 +3006,23 @@
     "description": "Make Beautiful Flow Diagrams",
     "isArchived": false,
     "pushedAt": "2026-07-13T03:58:27Z",
-    "stargazerCount": 1440,
+    "stargazerCount": 1441,
     "status": "",
     "url": "https://github.com/nowthis/sankeymatic"
   },
   "nunocoracao/blowfish": {
     "description": "Personal Website & Blog Theme for Hugo",
     "isArchived": false,
-    "pushedAt": "2026-11-14T12:59:53Z",
-    "stargazerCount": 2936,
+    "pushedAt": "2026-11-30T18:26:44Z",
+    "stargazerCount": 2950,
     "status": "🔥",
     "url": "https://github.com/nunocoracao/blowfish"
   },
   "nvbangg/awesome-morphe": {
     "description": "Explore all Morphe resources, patch bundles and community projects.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:12:17Z",
-    "stargazerCount": 517,
+    "pushedAt": "2026-12-01T12:02:11Z",
+    "stargazerCount": 544,
     "status": "🔥",
     "url": "https://github.com/nvbangg/awesome-morphe"
   },
@@ -3022,55 +3030,55 @@
     "description": "Magnificent app which corrects your previous console command.",
     "isArchived": false,
     "pushedAt": "2024-07-19T14:56:13Z",
-    "stargazerCount": 97957,
+    "stargazerCount": 98024,
     "status": "💤",
     "url": "https://github.com/nvbn/thefuck"
   },
   "obsproject/obs-websocket": {
     "description": "Remote-control of OBS Studio through WebSocket",
     "isArchived": false,
-    "pushedAt": "2026-10-08T19:32:45Z",
-    "stargazerCount": 4389,
-    "status": "",
+    "pushedAt": "2026-11-24T22:57:15Z",
+    "stargazerCount": 4403,
+    "status": "🔥",
     "url": "https://github.com/obsproject/obs-websocket"
   },
   "octobox/octobox": {
     "description": "📮 Untangle your GitHub Notifications",
     "isArchived": false,
-    "pushedAt": "2026-11-14T07:36:28Z",
-    "stargazerCount": 4493,
+    "pushedAt": "2026-12-01T09:21:12Z",
+    "stargazerCount": 4495,
     "status": "🔥",
     "url": "https://github.com/octobox/octobox"
   },
   "odysseus-dev/odysseus": {
     "description": "Self-hosted AI workspace. ",
     "isArchived": false,
-    "pushedAt": "2026-11-15T02:59:17Z",
-    "stargazerCount": 95645,
+    "pushedAt": "2026-11-29T10:37:30Z",
+    "stargazerCount": 96112,
     "status": "🔥",
     "url": "https://github.com/odysseus-dev/odysseus"
   },
   "offa/android-foss": {
     "description": "A list of Free and Open Source Software (FOSS) for Android – saving Freedom and Privacy.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T22:13:04Z",
-    "stargazerCount": 11705,
+    "pushedAt": "2026-11-29T15:12:40Z",
+    "stargazerCount": 11832,
     "status": "🔥",
     "url": "https://github.com/offa/android-foss"
   },
   "ohmyzsh/ohmyzsh": {
-    "description": "🙃   A delightful community-driven (with 2,500+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community.",
+    "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
     "isArchived": false,
-    "pushedAt": "2026-11-09T12:36:12Z",
-    "stargazerCount": 190642,
+    "pushedAt": "2026-11-29T17:09:44Z",
+    "stargazerCount": 190993,
     "status": "🔥",
     "url": "https://github.com/ohmyzsh/ohmyzsh"
   },
   "ollama/ollama": {
-    "description": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+    "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T00:00:10Z",
-    "stargazerCount": 186990,
+    "pushedAt": "2026-12-01T07:00:13Z",
+    "stargazerCount": 188717,
     "status": "🔥",
     "url": "https://github.com/ollama/ollama"
   },
@@ -3078,63 +3086,63 @@
     "description": "📙 Amazon Web Services — a practical guide",
     "isArchived": false,
     "pushedAt": "2024-08-16T02:51:54Z",
-    "stargazerCount": 36463,
+    "stargazerCount": 36459,
     "status": "💤",
     "url": "https://github.com/open-guides/og-aws"
   },
   "open-webui/open-webui": {
     "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
     "isArchived": false,
-    "pushedAt": "2026-11-14T16:17:23Z",
-    "stargazerCount": 158674,
+    "pushedAt": "2026-12-01T00:38:57Z",
+    "stargazerCount": 159954,
     "status": "🔥",
     "url": "https://github.com/open-webui/open-webui"
   },
   "openclaw/openclaw": {
     "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:43:16Z",
-    "stargazerCount": 394467,
+    "pushedAt": "2026-12-01T12:56:39Z",
+    "stargazerCount": 395500,
     "status": "🔥",
     "url": "https://github.com/openclaw/openclaw"
   },
   "openobserve/openobserve": {
     "description": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability. A sophisticated, simple and highly performant alternative to Datadog, Splunk, and Elasticsearch with 140x lower storage costs and single binary deployment.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:10:56Z",
-    "stargazerCount": 23060,
+    "pushedAt": "2026-12-01T12:49:57Z",
+    "stargazerCount": 23242,
     "status": "🔥",
     "url": "https://github.com/openobserve/openobserve"
   },
   "openwrt/luci": {
     "description": "LuCI - OpenWrt Configuration Interface",
     "isArchived": false,
-    "pushedAt": "2026-11-14T11:25:38Z",
-    "stargazerCount": 7982,
+    "pushedAt": "2026-12-01T12:02:35Z",
+    "stargazerCount": 8018,
     "status": "🔥",
     "url": "https://github.com/openwrt/luci"
   },
   "openwrt/openwrt": {
     "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T19:56:20Z",
-    "stargazerCount": 29209,
+    "pushedAt": "2026-12-01T11:47:35Z",
+    "stargazerCount": 29433,
     "status": "🔥",
     "url": "https://github.com/openwrt/openwrt"
   },
   "orf/gping": {
     "description": "Ping, but with a graph",
     "isArchived": false,
-    "pushedAt": "2026-11-05T10:33:29Z",
-    "stargazerCount": 12740,
-    "status": "",
+    "pushedAt": "2026-11-26T10:32:56Z",
+    "stargazerCount": 12764,
+    "status": "🔥",
     "url": "https://github.com/orf/gping"
   },
   "originalankur/maptoposter": {
     "description": "Transform your favorite cities into beautiful, minimalist designs. MapToPoster lets you create and export visually striking map posters with code.",
     "isArchived": false,
     "pushedAt": "2026-08-06T07:57:04Z",
-    "stargazerCount": 14305,
+    "stargazerCount": 14357,
     "status": "",
     "url": "https://github.com/originalankur/maptoposter"
   },
@@ -3142,7 +3150,7 @@
     "description": "make your macbook's trackpad talk using its haptic motor",
     "isArchived": false,
     "pushedAt": "2026-11-24T02:43:05Z",
-    "stargazerCount": 1573,
+    "stargazerCount": 2091,
     "status": "🔥",
     "url": "https://github.com/os6/nospeaker"
   },
@@ -3150,7 +3158,7 @@
     "description": "Whoami provides enhanced privacy, anonymity for Debian and Arch based linux distributions",
     "isArchived": false,
     "pushedAt": "2025-10-13T04:17:18Z",
-    "stargazerCount": 2325,
+    "stargazerCount": 2329,
     "status": "💤",
     "url": "https://github.com/owerdogan/whoami-project"
   },
@@ -3158,31 +3166,31 @@
     "description": "A minimalist design exploration",
     "isArchived": false,
     "pushedAt": "2025-08-20T18:22:08Z",
-    "stargazerCount": 3213,
+    "stargazerCount": 3220,
     "status": "💤",
     "url": "https://github.com/owickstrom/the-monospace-web"
   },
   "paperclipai/paperclip": {
     "description": "The open-source app everyone uses to manage agents at work",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:42:13Z",
-    "stargazerCount": 113960,
+    "pushedAt": "2026-12-01T12:51:22Z",
+    "stargazerCount": 118607,
     "status": "🔥",
     "url": "https://github.com/paperclipai/paperclip"
   },
   "paperless-ngx/paperless-ngx": {
     "description": "A community-supported supercharged document management system: scan, index and archive all your documents",
     "isArchived": false,
-    "pushedAt": "2026-11-15T00:35:44Z",
-    "stargazerCount": 48127,
+    "pushedAt": "2026-12-01T12:24:52Z",
+    "stargazerCount": 48844,
     "status": "🔥",
     "url": "https://github.com/paperless-ngx/paperless-ngx"
   },
   "pbakaus/impeccable": {
     "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:29:31Z",
-    "stargazerCount": 110286,
+    "pushedAt": "2026-12-01T12:35:01Z",
+    "stargazerCount": 120017,
     "status": "🔥",
     "url": "https://github.com/pbakaus/impeccable"
   },
@@ -3190,15 +3198,15 @@
     "description": "🚨 CVE-2023-45866 - BlueDucky Implementation (Using DuckyScript) 🔓 Unauthenticated Peering Leading to Code Execution (Using HID Keyboard)",
     "isArchived": false,
     "pushedAt": "2026-02-11T00:03:00Z",
-    "stargazerCount": 1914,
+    "stargazerCount": 1921,
     "status": "",
     "url": "https://github.com/pentestfunctions/BlueDucky"
   },
   "permissionlesstech/bitchat": {
     "description": "bluetooth mesh chat, IRC vibes",
     "isArchived": false,
-    "pushedAt": "2026-11-11T03:33:25Z",
-    "stargazerCount": 37147,
+    "pushedAt": "2026-12-01T06:57:03Z",
+    "stargazerCount": 37227,
     "status": "🔥",
     "url": "https://github.com/permissionlesstech/bitchat"
   },
@@ -3206,7 +3214,7 @@
     "description": "A detailed Discord data package explorer designed to help users visualize the data Discord collects.",
     "isArchived": false,
     "pushedAt": "2026-07-27T18:54:26Z",
-    "stargazerCount": 557,
+    "stargazerCount": 553,
     "status": "",
     "url": "https://github.com/peterhanania/Discord-Package"
   },
@@ -3214,15 +3222,15 @@
     "description": "Exporter sa collection SensCritique pour Letterboxd.",
     "isArchived": false,
     "pushedAt": "2026-08-04T12:49:20Z",
-    "stargazerCount": 29,
+    "stargazerCount": 30,
     "status": "",
     "url": "https://github.com/phileastv/SensBoxd"
   },
   "photoprism/photoprism": {
     "description": "AI-Powered Photos App 🌈💎✨",
     "isArchived": false,
-    "pushedAt": "2026-11-12T09:26:11Z",
-    "stargazerCount": 40452,
+    "pushedAt": "2026-11-30T18:16:07Z",
+    "stargazerCount": 40502,
     "status": "🔥",
     "url": "https://github.com/photoprism/photoprism"
   },
@@ -3230,23 +3238,23 @@
     "description": "PHP Server Monitor",
     "isArchived": false,
     "pushedAt": "2026-11-03T18:33:18Z",
-    "stargazerCount": 2189,
+    "stargazerCount": 2188,
     "status": "",
     "url": "https://github.com/phpservermon/phpservermon"
   },
   "pi-hole/pi-hole": {
     "description": "A black hole for Internet advertisements",
     "isArchived": false,
-    "pushedAt": "2026-11-14T16:44:58Z",
-    "stargazerCount": 62013,
+    "pushedAt": "2026-11-29T17:59:17Z",
+    "stargazerCount": 62314,
     "status": "🔥",
     "url": "https://github.com/pi-hole/pi-hole"
   },
   "pirate/wireguard-docs": {
     "description": "📖 Unofficial WireGuard Documentation: Setup, Usage, Configuration, and full example setups for VPNs supporting both servers & roaming clients.",
     "isArchived": false,
-    "pushedAt": "2026-03-21T16:59:32Z",
-    "stargazerCount": 5068,
+    "pushedAt": "2026-11-23T09:07:30Z",
+    "stargazerCount": 5066,
     "status": "",
     "url": "https://github.com/pirate/wireguard-docs"
   },
@@ -3254,7 +3262,7 @@
     "description": "The Simplest VPN installer, designed for Raspberry Pi",
     "isArchived": false,
     "pushedAt": "2026-08-30T16:02:38Z",
-    "stargazerCount": 8071,
+    "stargazerCount": 8075,
     "status": "",
     "url": "https://github.com/pivpn/pivpn"
   },
@@ -3262,7 +3270,7 @@
     "description": "",
     "isArchived": true,
     "pushedAt": "2026-03-05T23:14:16Z",
-    "stargazerCount": 11314,
+    "stargazerCount": 11296,
     "status": "📦",
     "url": "https://github.com/pixeltris/TwitchAdSolutions"
   },
@@ -3277,8 +3285,8 @@
   "pluja/awesome-privacy": {
     "description": "Awesome Privacy - A curated list of services and alternatives that respect your privacy because PRIVACY MATTERS.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T10:34:20Z",
-    "stargazerCount": 20296,
+    "pushedAt": "2026-12-01T06:24:12Z",
+    "stargazerCount": 20396,
     "status": "🔥",
     "url": "https://github.com/pluja/awesome-privacy"
   },
@@ -3286,15 +3294,15 @@
     "description": "A fast and easy-to-use status bar",
     "isArchived": false,
     "pushedAt": "2025-09-24T08:29:01Z",
-    "stargazerCount": 15372,
+    "stargazerCount": 15384,
     "status": "💤",
     "url": "https://github.com/polybar/polybar"
   },
   "portfolio-performance/portfolio": {
     "description": "Track and evaluate the performance of your investment portfolio across stocks, cryptocurrencies, and other assets.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T09:38:29Z",
-    "stargazerCount": 4167,
+    "pushedAt": "2026-11-30T17:45:42Z",
+    "stargazerCount": 4192,
     "status": "🔥",
     "url": "https://github.com/portfolio-performance/portfolio"
   },
@@ -3309,24 +3317,24 @@
   "pranshuparmar/witr": {
     "description": "Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI. ",
     "isArchived": false,
-    "pushedAt": "2026-10-23T03:02:05Z",
-    "stargazerCount": 23002,
-    "status": "",
+    "pushedAt": "2026-12-01T12:45:45Z",
+    "stargazerCount": 23521,
+    "status": "🔥",
     "url": "https://github.com/pranshuparmar/witr"
   },
   "processone/ejabberd": {
     "description": "Robust, Ubiquitous and Massively Scalable Messaging Platform (XMPP, MQTT, SIP Server)",
     "isArchived": false,
-    "pushedAt": "2026-11-10T14:43:20Z",
-    "stargazerCount": 6751,
+    "pushedAt": "2026-11-29T10:02:49Z",
+    "stargazerCount": 6756,
     "status": "🔥",
     "url": "https://github.com/processone/ejabberd"
   },
   "processone/fluux-messenger": {
     "description": "Fluux Messenger: A fast, modern, cross-platform XMPP client for communities and organizations.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T01:34:15Z",
-    "stargazerCount": 449,
+    "pushedAt": "2026-12-01T12:48:58Z",
+    "stargazerCount": 454,
     "status": "🔥",
     "url": "https://github.com/processone/fluux-messenger"
   },
@@ -3341,40 +3349,40 @@
   "prometheus/blackbox_exporter": {
     "description": "Blackbox prober exporter",
     "isArchived": false,
-    "pushedAt": "2026-11-10T13:37:43Z",
-    "stargazerCount": 5945,
+    "pushedAt": "2026-12-01T07:50:22Z",
+    "stargazerCount": 5975,
     "status": "🔥",
     "url": "https://github.com/prometheus/blackbox_exporter"
   },
   "prometheus/node_exporter": {
     "description": "Exporter for machine metrics",
     "isArchived": false,
-    "pushedAt": "2026-11-10T19:25:06Z",
-    "stargazerCount": 13929,
+    "pushedAt": "2026-11-30T12:20:15Z",
+    "stargazerCount": 13994,
     "status": "🔥",
     "url": "https://github.com/prometheus/node_exporter"
   },
   "proxifly/free-proxy-list": {
     "description": "🚀 Free HTTP, SOCKS4, & SOCKS5 proxy list * Updated every 5 minutes * and rotating proxy API (100+ countries)",
     "isArchived": false,
-    "pushedAt": "2026-11-15T00:53:09Z",
-    "stargazerCount": 7052,
+    "pushedAt": "2026-12-01T04:53:23Z",
+    "stargazerCount": 7135,
     "status": "🔥",
     "url": "https://github.com/proxifly/free-proxy-list"
   },
   "punkpeye/awesome-mcp-servers": {
     "description": "A collection of MCP servers.",
     "isArchived": false,
-    "pushedAt": "2026-11-06T17:59:03Z",
-    "stargazerCount": 97712,
-    "status": "",
+    "pushedAt": "2026-11-30T09:32:12Z",
+    "stargazerCount": 98694,
+    "status": "🔥",
     "url": "https://github.com/punkpeye/awesome-mcp-servers"
   },
   "pvvx/ATC_MiThermometer": {
     "description": "Custom firmware for the Xiaomi Thermometers and Telink Flasher ",
     "isArchived": false,
-    "pushedAt": "2026-11-02T02:31:59Z",
-    "stargazerCount": 4344,
+    "pushedAt": "2026-11-23T01:41:33Z",
+    "stargazerCount": 4371,
     "status": "",
     "url": "https://github.com/pvvx/ATC_MiThermometer"
   },
@@ -3382,15 +3390,15 @@
     "description": "Custom firmware for Zigbee 3.0 IoT devices on the TLSR825x chip",
     "isArchived": false,
     "pushedAt": "2026-11-09T21:17:17Z",
-    "stargazerCount": 820,
-    "status": "🔥",
+    "stargazerCount": 823,
+    "status": "",
     "url": "https://github.com/pvvx/ZigbeeTLc"
   },
   "pystardust/ani-cli": {
     "description": "A cli tool to browse and play anime",
     "isArchived": false,
-    "pushedAt": "2026-11-10T18:41:11Z",
-    "stargazerCount": 14129,
+    "pushedAt": "2026-11-25T21:20:08Z",
+    "stargazerCount": 14193,
     "status": "🔥",
     "url": "https://github.com/pystardust/ani-cli"
   },
@@ -3398,7 +3406,7 @@
     "description": "🐶 A curated list of Web Security materials and resources.",
     "isArchived": false,
     "pushedAt": "2026-11-02T14:05:42Z",
-    "stargazerCount": 14060,
+    "stargazerCount": 14121,
     "status": "",
     "url": "https://github.com/qazbnm456/awesome-web-security"
   },
@@ -3414,7 +3422,7 @@
     "description": "A lightweight and high-performance reverse proxy for NAT traversal, written in Rust. An alternative to frp and ngrok.",
     "isArchived": false,
     "pushedAt": "2026-08-23T15:38:44Z",
-    "stargazerCount": 14461,
+    "stargazerCount": 14519,
     "status": "",
     "url": "https://github.com/rathole-org/rathole"
   },
@@ -3422,23 +3430,23 @@
     "description": "A terminal-based AWS cost and resource dashboard built with Python and the Rich library. It provides an overview of AWS spend by account, service-level breakdowns, budget tracking, and EC2 instance summaries.",
     "isArchived": false,
     "pushedAt": "2026-11-13T11:45:53Z",
-    "stargazerCount": 1285,
-    "status": "🔥",
+    "stargazerCount": 1283,
+    "status": "",
     "url": "https://github.com/ravikiranvm/aws-finops-dashboard"
   },
   "rclone/rclone-webui-react": {
     "description": "A full fledged UI for the rclone cloud sync tool",
     "isArchived": true,
     "pushedAt": "2026-08-18T13:22:42Z",
-    "stargazerCount": 1558,
+    "stargazerCount": 1556,
     "status": "📦",
     "url": "https://github.com/rclone/rclone-webui-react"
   },
   "reactive-resume/reactive-resume": {
     "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
     "isArchived": false,
-    "pushedAt": "2026-11-14T06:52:38Z",
-    "stargazerCount": 45760,
+    "pushedAt": "2026-12-01T11:15:24Z",
+    "stargazerCount": 46256,
     "status": "🔥",
     "url": "https://github.com/reactive-resume/reactive-resume"
   },
@@ -3446,7 +3454,7 @@
     "description": "The recalbox repository moved to https://gitlab.com/recalbox/recalbox",
     "isArchived": true,
     "pushedAt": "2020-11-01T18:16:06Z",
-    "stargazerCount": 2216,
+    "stargazerCount": 2217,
     "status": "📦",
     "url": "https://github.com/recalbox/recalbox-os"
   },
@@ -3454,23 +3462,23 @@
     "description": "A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators.",
     "isArchived": false,
     "pushedAt": "2026-10-18T19:56:10Z",
-    "stargazerCount": 10186,
+    "stargazerCount": 10283,
     "status": "",
     "url": "https://github.com/reconurge/flowsint"
   },
   "restic/restic": {
     "description": "Fast, secure, efficient backup program",
     "isArchived": false,
-    "pushedAt": "2026-11-06T20:42:11Z",
-    "stargazerCount": 37230,
-    "status": "",
+    "pushedAt": "2026-12-01T01:42:08Z",
+    "stargazerCount": 37605,
+    "status": "🔥",
     "url": "https://github.com/restic/restic"
   },
   "rhiever/TwitterFollowBot": {
     "description": "A Python bot that automates several actions on Twitter, such as following users and favoriting tweets.",
     "isArchived": false,
     "pushedAt": "2022-09-19T13:36:05Z",
-    "stargazerCount": 1336,
+    "stargazerCount": 1334,
     "status": "💤",
     "url": "https://github.com/rhiever/TwitterFollowBot"
   },
@@ -3478,7 +3486,7 @@
     "description": "a standard filetree for /r/datacurator [ and r/datahoarder ]",
     "isArchived": false,
     "pushedAt": "2024-08-26T18:52:19Z",
-    "stargazerCount": 1651,
+    "stargazerCount": 1653,
     "status": "💤",
     "url": "https://github.com/roboyoshi/datacurator-filetree"
   },
@@ -3494,16 +3502,16 @@
     "description": "🇫🇷  Skills pour agents IA spécialisés dans la bureaucratie française : Comptable, Notaire, ...",
     "isArchived": false,
     "pushedAt": "2026-11-12T15:12:52Z",
-    "stargazerCount": 2602,
-    "status": "🔥",
+    "stargazerCount": 2644,
+    "status": "",
     "url": "https://github.com/romainsimon/paperasse"
   },
   "romkatv/powerlevel10k": {
     "description": "A Zsh theme",
     "isArchived": false,
-    "pushedAt": "2026-11-13T17:06:07Z",
-    "stargazerCount": 55379,
-    "status": "🔥",
+    "pushedAt": "2026-11-19T07:08:12Z",
+    "stargazerCount": 55412,
+    "status": "",
     "url": "https://github.com/romkatv/powerlevel10k"
   },
   "romkatv/zsh-bench": {
@@ -3517,15 +3525,15 @@
   "rothgar/awesome-tuis": {
     "description": "List of projects that provide terminal user interfaces",
     "isArchived": false,
-    "pushedAt": "2026-11-03T00:28:44Z",
-    "stargazerCount": 21099,
+    "pushedAt": "2026-11-23T05:36:32Z",
+    "stargazerCount": 21177,
     "status": "",
     "url": "https://github.com/rothgar/awesome-tuis"
   },
   "rubiin/tsumiki": {
     "description": "modular panel written on fabric",
     "isArchived": false,
-    "pushedAt": "2026-11-14T11:28:02Z",
+    "pushedAt": "2026-11-30T21:30:19Z",
     "stargazerCount": 237,
     "status": "🔥",
     "url": "https://github.com/rubiin/tsumiki"
@@ -3533,17 +3541,17 @@
   "ruvnet/RuView": {
     "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T00:27:31Z",
-    "stargazerCount": 104305,
+    "pushedAt": "2026-12-01T12:18:55Z",
+    "stargazerCount": 105732,
     "status": "🔥",
     "url": "https://github.com/ruvnet/RuView"
   },
   "rx342/senscritique2letterboxd": {
     "description": "Move your Senscritique library to Letterboxd",
     "isArchived": false,
-    "pushedAt": "2026-11-06T08:40:34Z",
+    "pushedAt": "2026-11-27T09:18:52Z",
     "stargazerCount": 27,
-    "status": "",
+    "status": "🔥",
     "url": "https://github.com/rx342/senscritique2letterboxd"
   },
   "rztprog/outlook-web-plus": {
@@ -3558,7 +3566,7 @@
     "description": "Find emails of Github users",
     "isArchived": false,
     "pushedAt": "2019-05-05T15:49:59Z",
-    "stargazerCount": 604,
+    "stargazerCount": 601,
     "status": "💤",
     "url": "https://github.com/s0md3v/Zen"
   },
@@ -3566,7 +3574,7 @@
     "description": "A basic tool to check security headers of a website",
     "isArchived": false,
     "pushedAt": "2026-03-07T12:44:50Z",
-    "stargazerCount": 858,
+    "stargazerCount": 857,
     "status": "",
     "url": "https://github.com/santoru/shcheck"
   },
@@ -3582,31 +3590,31 @@
     "description": "A collection of awesome software, libraries, documents, books, resources and cools stuffs about security.",
     "isArchived": false,
     "pushedAt": "2026-01-11T02:00:26Z",
-    "stargazerCount": 15110,
+    "stargazerCount": 15192,
     "status": "",
     "url": "https://github.com/sbilly/awesome-security"
   },
   "searxng/searxng": {
     "description": "SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T09:20:31Z",
-    "stargazerCount": 39557,
+    "pushedAt": "2026-11-30T06:59:32Z",
+    "stargazerCount": 40066,
     "status": "🔥",
     "url": "https://github.com/searxng/searxng"
   },
   "seerr-team/seerr": {
     "description": "Open-source media request and discovery manager for Jellyfin, Plex, and Emby.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T23:56:25Z",
-    "stargazerCount": 13227,
+    "pushedAt": "2026-12-01T12:19:58Z",
+    "stargazerCount": 13397,
     "status": "🔥",
     "url": "https://github.com/seerr-team/seerr"
   },
   "semaphoreui/semaphore": {
     "description": "Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T16:49:47Z",
-    "stargazerCount": 14413,
+    "pushedAt": "2026-12-01T11:24:40Z",
+    "stargazerCount": 14492,
     "status": "🔥",
     "url": "https://github.com/semaphoreui/semaphore"
   },
@@ -3614,39 +3622,39 @@
     "description": "A lightweight DIY Linktree alternative.",
     "isArchived": false,
     "pushedAt": "2026-07-29T04:49:45Z",
-    "stargazerCount": 3127,
+    "stargazerCount": 3144,
     "status": "",
     "url": "https://github.com/sethcottle/littlelink"
   },
   "shadps4-emu/shadPS4": {
     "description": "PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++",
     "isArchived": false,
-    "pushedAt": "2026-11-14T17:33:38Z",
-    "stargazerCount": 34182,
+    "pushedAt": "2026-11-30T00:41:19Z",
+    "stargazerCount": 34430,
     "status": "🔥",
     "url": "https://github.com/shadps4-emu/shadPS4"
   },
   "sharkdp/bat": {
     "description": "A cat(1) clone with wings.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T23:04:40Z",
-    "stargazerCount": 61261,
+    "pushedAt": "2026-11-30T19:55:40Z",
+    "stargazerCount": 61655,
     "status": "🔥",
     "url": "https://github.com/sharkdp/bat"
   },
   "sharkdp/fd": {
     "description": "A simple, fast and user-friendly alternative to 'find'",
     "isArchived": false,
-    "pushedAt": "2026-11-14T05:30:50Z",
-    "stargazerCount": 45063,
+    "pushedAt": "2026-11-30T17:42:36Z",
+    "stargazerCount": 45311,
     "status": "🔥",
     "url": "https://github.com/sharkdp/fd"
   },
   "sherlock-project/sherlock": {
     "description": "Hunt down social media accounts by username across social networks",
     "isArchived": false,
-    "pushedAt": "2026-11-14T05:13:08Z",
-    "stargazerCount": 111854,
+    "pushedAt": "2026-12-01T05:17:52Z",
+    "stargazerCount": 119884,
     "status": "🔥",
     "url": "https://github.com/sherlock-project/sherlock"
   },
@@ -3661,104 +3669,104 @@
   "simplex-chat/simplex-chat": {
     "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
     "isArchived": false,
-    "pushedAt": "2026-11-15T00:03:35Z",
-    "stargazerCount": 19698,
+    "pushedAt": "2026-12-01T10:59:44Z",
+    "stargazerCount": 19809,
     "status": "🔥",
     "url": "https://github.com/simplex-chat/simplex-chat"
   },
   "sipeed/picoclaw": {
     "description": "Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creativity",
     "isArchived": false,
-    "pushedAt": "2026-11-05T17:14:26Z",
-    "stargazerCount": 30130,
-    "status": "",
+    "pushedAt": "2026-11-26T17:15:31Z",
+    "stargazerCount": 30181,
+    "status": "🔥",
     "url": "https://github.com/sipeed/picoclaw"
   },
   "six2dez/reconftw": {
     "description": "reconFTW is a tool designed to perform automated recon on a target domain by running the best set of tools to perform scanning and finding out vulnerabilities",
     "isArchived": false,
-    "pushedAt": "2026-11-02T11:45:32Z",
-    "stargazerCount": 8372,
-    "status": "",
+    "pushedAt": "2026-11-30T12:10:30Z",
+    "stargazerCount": 8430,
+    "status": "🔥",
     "url": "https://github.com/six2dez/reconftw"
   },
   "siyuan-note/siyuan": {
     "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:39:08Z",
-    "stargazerCount": 47231,
+    "pushedAt": "2026-12-01T12:48:21Z",
+    "stargazerCount": 47488,
     "status": "🔥",
     "url": "https://github.com/siyuan-note/siyuan"
   },
   "soxoj/maigret": {
     "description": "🕵️‍♂️ Collect a dossier on a person by username from 6K websites",
     "isArchived": false,
-    "pushedAt": "2026-11-14T09:21:15Z",
-    "stargazerCount": 40690,
+    "pushedAt": "2026-12-01T11:01:06Z",
+    "stargazerCount": 41489,
     "status": "🔥",
     "url": "https://github.com/soxoj/maigret"
   },
   "spacedriveapp/spacedrive": {
     "description": "Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesystem written in Rust.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T14:23:38Z",
-    "stargazerCount": 39515,
+    "pushedAt": "2026-12-01T12:52:39Z",
+    "stargazerCount": 39651,
     "status": "🔥",
     "url": "https://github.com/spacedriveapp/spacedrive"
   },
   "spantaleev/matrix-docker-ansible-deploy": {
     "description": "🐳 Matrix (An open network for secure, decentralized communication) server setup using Ansible and Docker",
     "isArchived": false,
-    "pushedAt": "2026-11-15T02:09:13Z",
-    "stargazerCount": 6527,
+    "pushedAt": "2026-12-01T12:24:31Z",
+    "stargazerCount": 6535,
     "status": "🔥",
     "url": "https://github.com/spantaleev/matrix-docker-ansible-deploy"
   },
   "spicetify/cli": {
     "description": "Command-line tool to customize Spotify client. Supports Windows, macOS, and Linux.",
     "isArchived": false,
-    "pushedAt": "2026-11-12T17:09:26Z",
-    "stargazerCount": 25516,
-    "status": "🔥",
+    "pushedAt": "2026-11-20T05:25:29Z",
+    "stargazerCount": 25706,
+    "status": "",
     "url": "https://github.com/spicetify/cli"
   },
   "spicetify/marketplace": {
     "description": "Download extensions and themes directly from Spicetify",
     "isArchived": false,
-    "pushedAt": "2026-11-07T03:35:30Z",
-    "stargazerCount": 1597,
-    "status": "",
+    "pushedAt": "2026-11-23T13:59:00Z",
+    "stargazerCount": 1610,
+    "status": "🔥",
     "url": "https://github.com/spicetify/marketplace"
   },
   "squidfunk/mkdocs-material": {
     "description": "Documentation that simply works",
     "isArchived": false,
-    "pushedAt": "2026-11-07T15:40:17Z",
-    "stargazerCount": 27618,
-    "status": "🔥",
+    "pushedAt": "2026-11-19T19:51:06Z",
+    "stargazerCount": 27655,
+    "status": "",
     "url": "https://github.com/squidfunk/mkdocs-material"
   },
   "srbhr/Resume-Matcher": {
     "description": "The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T14:29:04Z",
-    "stargazerCount": 29288,
+    "pushedAt": "2026-11-27T20:19:28Z",
+    "stargazerCount": 29471,
     "status": "🔥",
     "url": "https://github.com/srbhr/Resume-Matcher"
   },
   "starship/starship": {
     "description": "☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!",
     "isArchived": false,
-    "pushedAt": "2026-11-14T23:52:05Z",
-    "stargazerCount": 60736,
+    "pushedAt": "2026-11-30T19:09:18Z",
+    "stargazerCount": 61052,
     "status": "🔥",
     "url": "https://github.com/starship/starship"
   },
   "stats-organization/github-stats-extended": {
     "description": "Dynamically generate GitHub stats for your READMEs.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T00:48:44Z",
-    "stargazerCount": 1703,
+    "pushedAt": "2026-11-30T03:43:17Z",
+    "stargazerCount": 1778,
     "status": "🔥",
     "url": "https://github.com/stats-organization/github-stats-extended"
   },
@@ -3766,7 +3774,7 @@
     "description": "Le code civil français sous git",
     "isArchived": false,
     "pushedAt": "2015-08-07T08:57:43Z",
-    "stargazerCount": 2687,
+    "stargazerCount": 2691,
     "status": "💤",
     "url": "https://github.com/steeve/france.code-civil"
   },
@@ -3774,7 +3782,7 @@
     "description": "A third party Android application for the Pi-Hole® dashboard.",
     "isArchived": true,
     "pushedAt": "2025-02-19T15:47:41Z",
-    "stargazerCount": 392,
+    "stargazerCount": 391,
     "status": "📦",
     "url": "https://github.com/sterrenb/flutterhole"
   },
@@ -3782,23 +3790,23 @@
     "description": "A self-hosted file sharing platform that combines lightness and beauty, perfect for seamless and efficient file sharing.",
     "isArchived": true,
     "pushedAt": "2026-05-18T20:19:06Z",
-    "stargazerCount": 4643,
+    "stargazerCount": 4642,
     "status": "📦",
     "url": "https://github.com/stonith404/pingvin-share"
   },
   "streamlink/streamlink": {
     "description": "Streamlink is a CLI utility which pipes video streams from various services into a video player",
     "isArchived": false,
-    "pushedAt": "2026-11-14T18:17:14Z",
-    "stargazerCount": 11921,
+    "pushedAt": "2026-12-01T00:30:50Z",
+    "stargazerCount": 12017,
     "status": "🔥",
     "url": "https://github.com/streamlink/streamlink"
   },
   "streetwriters/notesnook": {
     "description": "A fully open source & end-to-end encrypted note taking alternative to Evernote.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T20:59:58Z",
-    "stargazerCount": 14940,
+    "pushedAt": "2026-12-01T12:45:58Z",
+    "stargazerCount": 14985,
     "status": "🔥",
     "url": "https://github.com/streetwriters/notesnook"
   },
@@ -3821,8 +3829,8 @@
   "sxyazi/yazi": {
     "description": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
     "isArchived": false,
-    "pushedAt": "2026-11-13T05:41:28Z",
-    "stargazerCount": 43408,
+    "pushedAt": "2026-12-01T07:01:12Z",
+    "stargazerCount": 43771,
     "status": "🔥",
     "url": "https://github.com/sxyazi/yazi"
   },
@@ -3838,7 +3846,7 @@
     "description": "A secure, configurable file-sharing and URL shortening web app written in Rust.",
     "isArchived": false,
     "pushedAt": "2026-09-08T13:17:42Z",
-    "stargazerCount": 4640,
+    "stargazerCount": 4648,
     "status": "",
     "url": "https://github.com/szabodanika/microbin"
   },
@@ -3846,15 +3854,15 @@
     "description": "%%30%30 Game: Don't touch the trees! (Thanks, Chrome dev team!)",
     "isArchived": false,
     "pushedAt": "2015-10-02T09:16:13Z",
-    "stargazerCount": 1502,
+    "stargazerCount": 1499,
     "status": "💤",
     "url": "https://github.com/szhu/3030"
   },
   "tale/headplane": {
     "description": "A feature-complete Web UI for Headscale",
     "isArchived": false,
-    "pushedAt": "2026-11-08T14:49:09Z",
-    "stargazerCount": 3307,
+    "pushedAt": "2026-11-29T16:46:09Z",
+    "stargazerCount": 3380,
     "status": "🔥",
     "url": "https://github.com/tale/headplane"
   },
@@ -3877,8 +3885,8 @@
   "team-spotube/spotube": {
     "description": "🎧 Open source music streaming app! Available for both desktop & mobile!",
     "isArchived": false,
-    "pushedAt": "2026-11-12T04:29:59Z",
-    "stargazerCount": 50772,
+    "pushedAt": "2026-12-01T08:58:44Z",
+    "stargazerCount": 51059,
     "status": "🔥",
     "url": "https://github.com/team-spotube/spotube"
   },
@@ -3886,7 +3894,7 @@
     "description": "Information Gathering Instagram.",
     "isArchived": false,
     "pushedAt": "2024-02-01T20:50:43Z",
-    "stargazerCount": 1594,
+    "stargazerCount": 1598,
     "status": "💤",
     "url": "https://github.com/th3unkn0n/osi.ig"
   },
@@ -3894,7 +3902,7 @@
     "description": "🍊☁️ Open-source* apps that replace SaaS product + tools, running in your own Cloudflare account",
     "isArchived": false,
     "pushedAt": "2026-11-01T10:58:03Z",
-    "stargazerCount": 1270,
+    "stargazerCount": 1375,
     "status": "",
     "url": "https://github.com/theoephraim/awesome-cloudflare-selfhosted"
   },
@@ -3902,7 +3910,7 @@
     "description": "Visualize your Google Location History using an interactive heatmap",
     "isArchived": false,
     "pushedAt": "2023-07-17T07:49:22Z",
-    "stargazerCount": 938,
+    "stargazerCount": 939,
     "status": "💤",
     "url": "https://github.com/theopolisme/location-history-visualizer"
   },
@@ -3910,15 +3918,15 @@
     "description": "Exploitation Framework for Embedded Devices",
     "isArchived": false,
     "pushedAt": "2026-05-05T14:02:26Z",
-    "stargazerCount": 13308,
+    "stargazerCount": 13361,
     "status": "",
     "url": "https://github.com/threat9/routersploit"
   },
   "tinyauthapp/tinyauth": {
     "description": "The tiniest OpenID Certified™ authorization and authentication server you have ever seen.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T00:22:48Z",
-    "stargazerCount": 8510,
+    "pushedAt": "2026-12-01T03:13:05Z",
+    "stargazerCount": 8555,
     "status": "🔥",
     "url": "https://github.com/tinyauthapp/tinyauth"
   },
@@ -3926,31 +3934,31 @@
     "description": "Tool for visualizing GitHub profiles",
     "isArchived": false,
     "pushedAt": "2026-02-22T13:17:02Z",
-    "stargazerCount": 19938,
+    "stargazerCount": 19942,
     "status": "",
     "url": "https://github.com/tipsy/profile-summary-for-github"
   },
   "toeverything/AFFiNE": {
     "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
     "isArchived": false,
-    "pushedAt": "2026-11-13T09:54:34Z",
-    "stargazerCount": 74540,
+    "pushedAt": "2026-12-01T12:50:58Z",
+    "stargazerCount": 81097,
     "status": "🔥",
     "url": "https://github.com/toeverything/AFFiNE"
   },
   "topgrade-rs/topgrade": {
     "description": "Upgrade all the things",
     "isArchived": false,
-    "pushedAt": "2026-11-14T15:48:48Z",
-    "stargazerCount": 4794,
+    "pushedAt": "2026-12-01T11:00:28Z",
+    "stargazerCount": 4858,
     "status": "🔥",
     "url": "https://github.com/topgrade-rs/topgrade"
   },
   "topjohnwu/Magisk": {
     "description": "The Magic Mask for Android",
     "isArchived": false,
-    "pushedAt": "2026-11-14T01:10:50Z",
-    "stargazerCount": 64013,
+    "pushedAt": "2026-11-24T06:21:30Z",
+    "stargazerCount": 64449,
     "status": "🔥",
     "url": "https://github.com/topjohnwu/Magisk"
   },
@@ -3958,55 +3966,55 @@
     "description": "",
     "isArchived": false,
     "pushedAt": "2026-11-10T07:19:28Z",
-    "stargazerCount": 411,
-    "status": "🔥",
+    "stargazerCount": 418,
+    "status": "",
     "url": "https://github.com/tortoise-wow/tortoise-wow"
   },
   "torvalds/AudioNoise": {
     "description": "Random digital audio effects",
     "isArchived": false,
     "pushedAt": "2026-05-08T17:20:22Z",
-    "stargazerCount": 4533,
+    "stargazerCount": 4541,
     "status": "",
     "url": "https://github.com/torvalds/AudioNoise"
   },
   "traefik/traefik": {
     "description": "The Cloud Native Application Proxy",
     "isArchived": false,
-    "pushedAt": "2026-11-13T16:12:07Z",
-    "stargazerCount": 65550,
+    "pushedAt": "2026-11-30T06:38:06Z",
+    "stargazerCount": 65873,
     "status": "🔥",
     "url": "https://github.com/traefik/traefik"
   },
   "trapexit/mergerfs": {
     "description": "a featureful union filesystem",
     "isArchived": false,
-    "pushedAt": "2026-11-15T00:27:20Z",
-    "stargazerCount": 5955,
-    "status": "🔥",
+    "pushedAt": "2026-11-23T06:55:16Z",
+    "stargazerCount": 5984,
+    "status": "",
     "url": "https://github.com/trapexit/mergerfs"
   },
   "trimstray/the-book-of-secret-knowledge": {
     "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
     "isArchived": false,
     "pushedAt": "2024-11-19T14:00:38Z",
-    "stargazerCount": 258559,
+    "stargazerCount": 262773,
     "status": "💤",
     "url": "https://github.com/trimstray/the-book-of-secret-knowledge"
   },
   "truelockmc/streambert": {
     "description": "A cross-platform Electron Desktop App to stream and download any Movie, TV Series or Anime in the World. Zero Ads and Tracking",
     "isArchived": false,
-    "pushedAt": "2026-11-01T16:30:44Z",
-    "stargazerCount": 6548,
-    "status": "",
+    "pushedAt": "2026-11-25T17:41:32Z",
+    "stargazerCount": 7386,
+    "status": "🔥",
     "url": "https://github.com/truelockmc/streambert"
   },
   "trufflesecurity/trufflehog": {
     "description": "Find, verify, and analyze leaked credentials",
     "isArchived": false,
-    "pushedAt": "2026-11-14T11:07:54Z",
-    "stargazerCount": 29344,
+    "pushedAt": "2026-12-01T11:50:40Z",
+    "stargazerCount": 29823,
     "status": "🔥",
     "url": "https://github.com/trufflesecurity/trufflehog"
   },
@@ -4014,15 +4022,15 @@
     "description": "Backup vaultwarden (formerly known as bitwarden_rs) SQLite3/PostgreSQL/MySQL/MariaDB database by rclone. (Docker)",
     "isArchived": false,
     "pushedAt": "2026-11-12T14:55:07Z",
-    "stargazerCount": 1915,
-    "status": "🔥",
+    "stargazerCount": 1923,
+    "status": "",
     "url": "https://github.com/ttionya/vaultwarden-backup"
   },
   "tw93/Mole": {
     "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
     "isArchived": false,
-    "pushedAt": "2026-11-15T03:10:54Z",
-    "stargazerCount": 75081,
+    "pushedAt": "2026-12-01T11:19:29Z",
+    "stargazerCount": 76782,
     "status": "🔥",
     "url": "https://github.com/tw93/Mole"
   },
@@ -4030,7 +4038,7 @@
     "description": "An advanced Twitter scraping & OSINT tool written in Python that doesn't use Twitter's API, allowing you to scrape a user's followers, following, Tweets and more while evading most API limitations.",
     "isArchived": true,
     "pushedAt": "2023-02-23T13:58:09Z",
-    "stargazerCount": 16411,
+    "stargazerCount": 16415,
     "status": "📦",
     "url": "https://github.com/twintproject/twint"
   },
@@ -4046,7 +4054,7 @@
     "description": "Source code for the X Recommendation Algorithm",
     "isArchived": false,
     "pushedAt": "2025-09-08T18:40:54Z",
-    "stargazerCount": 74080,
+    "stargazerCount": 74129,
     "status": "💤",
     "url": "https://github.com/twitter/the-algorithm"
   },
@@ -4054,15 +4062,15 @@
     "description": "Free API for outgoing SMS",
     "isArchived": false,
     "pushedAt": "2024-03-28T11:26:33Z",
-    "stargazerCount": 3392,
+    "stargazerCount": 3397,
     "status": "💤",
     "url": "https://github.com/typpo/textbelt"
   },
   "umami-software/umami": {
     "description": "Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T08:07:44Z",
-    "stargazerCount": 40153,
+    "pushedAt": "2026-12-01T10:29:03Z",
+    "stargazerCount": 40503,
     "status": "🔥",
     "url": "https://github.com/umami-software/umami"
   },
@@ -4078,15 +4086,15 @@
     "description": "Audio visualizer plugin for obs-studio",
     "isArchived": true,
     "pushedAt": "2022-03-30T11:53:32Z",
-    "stargazerCount": 617,
+    "stargazerCount": 616,
     "status": "📦",
     "url": "https://github.com/univrsal/spectralizer"
   },
   "usestrix/strix": {
     "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
     "isArchived": false,
-    "pushedAt": "2026-11-13T17:24:43Z",
-    "stargazerCount": 75602,
+    "pushedAt": "2026-12-01T11:55:39Z",
+    "stargazerCount": 78535,
     "status": "🔥",
     "url": "https://github.com/usestrix/strix"
   },
@@ -4094,23 +4102,23 @@
     "description": "",
     "isArchived": false,
     "pushedAt": "2024-12-25T20:42:57Z",
-    "stargazerCount": 3542,
+    "stargazerCount": 3547,
     "status": "💤",
     "url": "https://github.com/vanhoefm/krackattacks-scripts"
   },
   "ventoy/Ventoy": {
     "description": "A new bootable USB solution.",
     "isArchived": false,
-    "pushedAt": "2026-10-22T08:11:00Z",
-    "stargazerCount": 80907,
-    "status": "",
+    "pushedAt": "2026-11-24T02:22:06Z",
+    "stargazerCount": 81317,
+    "status": "🔥",
     "url": "https://github.com/ventoy/Ventoy"
   },
   "victornpb/undiscord": {
     "description": "Undiscord - Delete all messages in a Discord server / channel or DM (Easy and fast) Bulk delete",
     "isArchived": false,
     "pushedAt": "2025-12-22T13:59:45Z",
-    "stargazerCount": 6675,
+    "stargazerCount": 6687,
     "status": "",
     "url": "https://github.com/victornpb/undiscord"
   },
@@ -4118,7 +4126,7 @@
     "description": "A tool to generate your GitHub summary card for profile README",
     "isArchived": false,
     "pushedAt": "2026-11-05T06:55:16Z",
-    "stargazerCount": 3701,
+    "stargazerCount": 3708,
     "status": "",
     "url": "https://github.com/vn7n24fzkq/github-profile-summary-cards"
   },
@@ -4126,7 +4134,7 @@
     "description": "Automatically claims free games and DLCs on the Epic Games Store, Amazon Prime Gaming and GOG.",
     "isArchived": false,
     "pushedAt": "2026-11-05T16:52:56Z",
-    "stargazerCount": 4287,
+    "stargazerCount": 4305,
     "status": "",
     "url": "https://github.com/vogler/free-games-claimer"
   },
@@ -4134,39 +4142,39 @@
     "description": "Export/Backup Spotify playlists using the Web API",
     "isArchived": false,
     "pushedAt": "2026-10-20T19:56:23Z",
-    "stargazerCount": 4306,
+    "stargazerCount": 4335,
     "status": "",
     "url": "https://github.com/watsonbox/exportify"
   },
   "we-promise/sure": {
     "description": "The personal finance app for everyone (by everyone)",
     "isArchived": false,
-    "pushedAt": "2026-11-15T02:47:16Z",
-    "stargazerCount": 15374,
+    "pushedAt": "2026-12-01T12:57:02Z",
+    "stargazerCount": 18663,
     "status": "🔥",
     "url": "https://github.com/we-promise/sure"
   },
   "wg-easy/wg-easy": {
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI.",
     "isArchived": false,
-    "pushedAt": "2026-11-09T08:35:19Z",
-    "stargazerCount": 27492,
+    "pushedAt": "2026-11-30T09:20:03Z",
+    "stargazerCount": 27641,
     "status": "🔥",
     "url": "https://github.com/wg-easy/wg-easy"
   },
   "xpavle00/Habo": {
     "description": "Privacy-first habit tracker for iOS and Android. E2EE sync, self-hostable, built with Flutter.",
     "isArchived": false,
-    "pushedAt": "2026-11-11T18:14:03Z",
-    "stargazerCount": 1573,
-    "status": "🔥",
+    "pushedAt": "2026-11-16T14:50:46Z",
+    "stargazerCount": 1580,
+    "status": "",
     "url": "https://github.com/xpavle00/Habo"
   },
   "yamadashy/repomix": {
     "description": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T15:38:43Z",
-    "stargazerCount": 29271,
+    "pushedAt": "2026-11-30T16:50:25Z",
+    "stargazerCount": 29550,
     "status": "🔥",
     "url": "https://github.com/yamadashy/repomix"
   },
@@ -4174,23 +4182,23 @@
     "description": "Generate Viral Thumbnails with AI",
     "isArchived": false,
     "pushedAt": "2026-09-27T13:34:29Z",
-    "stargazerCount": 54,
+    "stargazerCount": 55,
     "status": "",
     "url": "https://github.com/yoanbernabeu/NanoThumbnail"
   },
   "yogeshojha/rengine": {
     "description": "reNgine is an automated reconnaissance framework for web applications with a focus on highly configurable streamlined recon process via Engines, recon data correlation and organization, continuous monitoring, backed by a database, and simple yet intuitive User Interface. reNgine makes it easy for penetration testers to gather reconnaissance with minimal configuration and with the help of reNgine's correlation, it just makes recon effortless.",
     "isArchived": false,
-    "pushedAt": "2026-11-08T08:54:08Z",
-    "stargazerCount": 8942,
-    "status": "🔥",
+    "pushedAt": "2026-11-20T23:48:56Z",
+    "stargazerCount": 8971,
+    "status": "",
     "url": "https://github.com/yogeshojha/rengine"
   },
   "yt-dlp/yt-dlp": {
     "description": "A feature-rich command-line audio/video downloader",
     "isArchived": false,
-    "pushedAt": "2026-11-14T19:36:49Z",
-    "stargazerCount": 207883,
+    "pushedAt": "2026-12-01T06:21:05Z",
+    "stargazerCount": 212051,
     "status": "🔥",
     "url": "https://github.com/yt-dlp/yt-dlp"
   },
@@ -4205,8 +4213,8 @@
   "yuliskov/SmartTube": {
     "description": "Browse media content with your own rules on Android TV",
     "isArchived": false,
-    "pushedAt": "2026-11-14T09:03:54Z",
-    "stargazerCount": 36341,
+    "pushedAt": "2026-12-01T12:25:26Z",
+    "stargazerCount": 36818,
     "status": "🔥",
     "url": "https://github.com/yuliskov/SmartTube"
   },
@@ -4221,16 +4229,16 @@
   "zensical/zensical": {
     "description": "A modern static site generator by the Material for MkDocs team",
     "isArchived": false,
-    "pushedAt": "2026-11-14T18:56:56Z",
-    "stargazerCount": 6177,
+    "pushedAt": "2026-12-01T11:47:57Z",
+    "stargazerCount": 6307,
     "status": "🔥",
     "url": "https://github.com/zensical/zensical"
   },
   "zerebos/ghostty-config": {
     "description": "A beautiful config generator for Ghostty terminal.",
     "isArchived": false,
-    "pushedAt": "2026-11-14T04:40:00Z",
-    "stargazerCount": 4333,
+    "pushedAt": "2026-11-29T00:31:13Z",
+    "stargazerCount": 4358,
     "status": "🔥",
     "url": "https://github.com/zerebos/ghostty-config"
   },
@@ -4238,7 +4246,7 @@
     "description": "🖼️ Wallpapers to match your Catppuccin setups!",
     "isArchived": false,
     "pushedAt": "2024-04-17T16:22:27Z",
-    "stargazerCount": 922,
+    "stargazerCount": 931,
     "status": "💤",
     "url": "https://github.com/zhichaoh/catppuccin-wallpapers"
   },
@@ -4246,7 +4254,7 @@
     "description": "Fish shell like syntax highlighting for Zsh.",
     "isArchived": false,
     "pushedAt": "2026-10-09T17:26:35Z",
-    "stargazerCount": 23087,
+    "stargazerCount": 23105,
     "status": "",
     "url": "https://github.com/zsh-users/zsh-syntax-highlighting"
   }
