@@ -27,10 +27,10 @@ Want to get in touch? Find all my contact methods and socials on my [contact pag
 <!-- STARS:START -->
 ## ⭐ Curated Stars
 
-**532 repos** across **30 categories**. Click any section to expand.
+**531 repos** across **30 categories**. Click any section to expand.
 
 <details>
-<summary><b>AI</b> &nbsp;·&nbsp; 39 ⭐ &nbsp;·&nbsp; <i>Local LLMs, AI coding agents, TTS engines and AI-augmented productivity tools.</i></summary>
+<summary><b>AI</b> &nbsp;·&nbsp; 38 ⭐ &nbsp;·&nbsp; <i>Local LLMs, AI coding agents, TTS engines and AI-augmented productivity tools.</i></summary>
 
 | Repo | Stars | Status | Description |
 | --- | --- | --- | --- |
@@ -40,7 +40,6 @@ Want to get in touch? Find all my contact methods and socials on my [contact pag
 | [`anomalyco/opencode`](https://github.com/anomalyco/opencode) | ⭐230.4k | 🔥 | The open source coding agent. |
 | [`ollama/ollama`](https://github.com/ollama/ollama) | ⭐188.7k | 🔥 | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
 | [`open-webui/open-webui`](https://github.com/open-webui/open-webui) | ⭐160.0k | 🔥 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
-| [`debpalash/VoiceStudio`](https://github.com/debpalash/VoiceStudio) | ⭐121.2k | 🔥 | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dub... |
 | [`pbakaus/impeccable`](https://github.com/pbakaus/impeccable) | ⭐120.0k | 🔥 | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, ... |
 | [`paperclipai/paperclip`](https://github.com/paperclipai/paperclip) | ⭐118.6k | 🔥 | The open-source app everyone uses to manage agents at work |
 | [`punkpeye/awesome-mcp-servers`](https://github.com/punkpeye/awesome-mcp-servers) | ⭐98.7k | 🔥 | A collection of MCP servers. |
@@ -443,8 +442,8 @@ Want to get in touch? Find all my contact methods and socials on my [contact pag
 | [`soxoj/maigret`](https://github.com/soxoj/maigret) | ⭐41.5k | 🔥 | 🕵️‍♂️ Collect a dossier on a person by username from 6K websites |
 | [`lissy93/web-check`](https://github.com/lissy93/web-check) | ⭐35.7k | 🔥 | 🕵️‍♂️ All-in-one OSINT tool for analysing any website |
 | [`blacklanternsecurity/bbot`](https://github.com/blacklanternsecurity/bbot) | ⭐11.4k | 🔥 | The recursive internet scanner for hackers. 🧡 |
+| [`flowsint/flowsint`](https://github.com/flowsint/flowsint) | ⭐10.3k | 🔥 | A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analys... |
 | [`Datalux/Osintgram`](https://github.com/Datalux/Osintgram) | ⭐16.0k |  | Osintgram is a OSINT tool on Instagram. It offers an interactive shell to perform analysis on Instagram acc... |
-| [`reconurge/flowsint`](https://github.com/reconurge/flowsint) | ⭐10.3k |  | A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analys... |
 | [`Lucksi/Mr.Holmes`](https://github.com/Lucksi/Mr.Holmes) | ⭐4.5k |  | A Complete Osint Tool :mag: |
 | [`musana/CF-Hero`](https://github.com/musana/CF-Hero) | ⭐2.7k |  | CF-Hero is a reconnaissance tool that uses multiple data sources to discover the origin IP addresses of Clo... |
 | [`l4rm4nd/LinkedInDumper`](https://github.com/l4rm4nd/LinkedInDumper) | ⭐624 |  | Python 3 script to dump/scrape/extract company employees from LinkedIn API |

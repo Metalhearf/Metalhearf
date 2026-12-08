@@ -1762,6 +1762,14 @@
     "status": "💤",
     "url": "https://github.com/fine/Quice"
   },
+  "flowsint/flowsint": {
+    "description": "A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators.",
+    "isArchived": false,
+    "pushedAt": "2026-12-07T21:22:39Z",
+    "stargazerCount": 10314,
+    "status": "🔥",
+    "url": "https://github.com/flowsint/flowsint"
+  },
   "fluxerapp/fluxer": {
     "description": "A free and open source instant messaging and VoIP chat app built for friends, groups, and communities.",
     "isArchived": false,
