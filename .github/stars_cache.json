@@ -3930,6 +3930,14 @@
     "status": "",
     "url": "https://github.com/threat9/routersploit"
   },
+  "tiann/iDroid": {
+    "description": "Open an app. You're in iOS.",
+    "isArchived": false,
+    "pushedAt": "2026-12-11T13:31:23Z",
+    "stargazerCount": 6876,
+    "status": "🔥",
+    "url": "https://github.com/tiann/iDroid"
+  },
   "tinyauthapp/tinyauth": {
     "description": "The tiniest OpenID Certified™ authorization and authentication server you have ever seen.",
     "isArchived": false,

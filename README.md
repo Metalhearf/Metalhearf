@@ -27,7 +27,7 @@ Want to get in touch? Find all my contact methods and socials on my [contact pag
 <!-- STARS:START -->
 ## ⭐ Curated Stars
 
-**532 repos** across **30 categories**. Click any section to expand.
+**533 repos** across **30 categories**. Click any section to expand.
 
 <details>
 <summary><b>AI</b> &nbsp;·&nbsp; 39 ⭐ &nbsp;·&nbsp; <i>Local LLMs, AI coding agents, TTS engines and AI-augmented productivity tools.</i></summary>
@@ -282,6 +282,37 @@ Want to get in touch? Find all my contact methods and socials on my [contact pag
 </details>
 
 <details>
+<summary><b>Android</b> &nbsp;·&nbsp; 23 ⭐ &nbsp;·&nbsp; <i>Debloaters, ReVanced/Magisk patches, FOSS apps and rooting utilities for Android.</i></summary>
+
+| Repo | Stars | Status | Description |
+| --- | --- | --- | --- |
+| [`Genymobile/scrcpy`](https://github.com/Genymobile/scrcpy) | ⭐156.3k | 🔥 | Display and control your Android device |
+| [`topjohnwu/Magisk`](https://github.com/topjohnwu/Magisk) | ⭐64.4k | 🔥 | The Magic Mask for Android |
+| [`Gathin23/cleanyourtv`](https://github.com/Gathin23/cleanyourtv) | ⭐62.3k | 🔥 | Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. |
+| [`yuliskov/SmartTube`](https://github.com/yuliskov/SmartTube) | ⭐36.8k | 🔥 | Browse media content with your own rules on Android TV |
+| [`beemdevelopment/Aegis`](https://github.com/beemdevelopment/Aegis) | ⭐13.7k | 🔥 | A free, secure and open source app for Android to manage your 2-step verification tokens. |
+| [`breezy-weather/breezy-weather`](https://github.com/breezy-weather/breezy-weather) | ⭐12.2k | 🔥 | A feature-rich weather app with good visualizations and more than 50 sources. |
+| [`offa/android-foss`](https://github.com/offa/android-foss) | ⭐11.8k | 🔥 | A list of Free and Open Source Software (FOSS) for Android – saving Freedom and Privacy. |
+| [`MorpheApp/morphe-manager`](https://github.com/MorpheApp/morphe-manager) | ⭐11.1k | 🔥 | Morphe app patcher for Android |
+| [`Universal-Debloater-Alliance/universal-android-debloater-next-generation`](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) | ⭐10.5k | 🔥 | Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, t... |
+| [`tiann/iDroid`](https://github.com/tiann/iDroid) | ⭐6.9k | 🔥 | Open an app. You're in iOS. |
+| [`crimera/piko`](https://github.com/crimera/piko) | ⭐6.2k | 🔥 | morphe patches for twitter and instagram |
+| [`MorpheApp/morphe-patches`](https://github.com/MorpheApp/morphe-patches) | ⭐5.3k | 🔥 | Morphe Patches |
+| [`bryanroscoe/shield_optimizer`](https://github.com/bryanroscoe/shield_optimizer) | ⭐1.9k | 🔥 | _(no description)_ |
+| [`Arcticons-Team/Arcticons`](https://github.com/Arcticons-Team/Arcticons) | ⭐1.6k | 🔥 | A monotone line-based icon pack for android |
+| [`nvbangg/awesome-morphe`](https://github.com/nvbangg/awesome-morphe) | ⭐544 | 🔥 | Explore all Morphe resources, patch bundles and community projects. |
+| [`ReVanced/revanced-manager`](https://github.com/ReVanced/revanced-manager) | ⭐30.3k |  | 💊 Application to use ReVanced on Android |
+| [`AbdurazaaqMohammed/AntiSplit-M`](https://github.com/AbdurazaaqMohammed/AntiSplit-M) | ⭐5.0k |  | App to AntiSplit (merge) split APKs (APKS/XAPK/APKM) to regular .APK file on Android |
+| [`corentin-c/SpotifyAutoPatcher`](https://github.com/corentin-c/SpotifyAutoPatcher) | ⭐628 |  | The easiest way to patch Spotify and Youtube Music, without the need to download APKs ! |
+| [`baltoche/futo-keyboard-lm-fr`](https://github.com/baltoche/futo-keyboard-lm-fr) | ⭐3 |  | French transformer language model for FUTO Keyboard (fr): 36M LLaMA matching the official ml4 spec, trained... |
+| [`0x192/universal-android-debloater`](https://github.com/0x192/universal-android-debloater) | ⭐20.5k | 💤 | Cross-platform GUI written in Rust using ADB to debloat non-rooted android devices. Improve your privacy, t... |
+| [`BaltiApps/Pixelify-Google-Photos`](https://github.com/BaltiApps/Pixelify-Google-Photos) | ⭐1.6k | 💤 | Pixelify GPhotos |
+| [`ayush5harma/PixelFeatureDrops`](https://github.com/ayush5harma/PixelFeatureDrops) | ⭐347 | 💤 | Magisk Module for Pixel Feature Drops that adds the system files for the same and spoof using the latest de... |
+| [`Team-xManager/xManager`](https://github.com/Team-xManager/xManager) | ⭐12.1k | 📦 | Ad-Free, New Features & Freedom |
+
+</details>
+
+<details>
 <summary><b>Privacy</b> &nbsp;·&nbsp; 23 ⭐ &nbsp;·&nbsp; <i>Tracker blockers, password managers, anonymous messaging and tools to escape surveillance.</i></summary>
 
 | Repo | Stars | Status | Description |
@@ -371,36 +402,6 @@ Want to get in touch? Find all my contact methods and socials on my [contact pag
 | [`rhiever/TwitterFollowBot`](https://github.com/rhiever/TwitterFollowBot) | ⭐1.3k | 💤 | A Python bot that automates several actions on Twitter, such as following users and favoriting tweets. |
 | [`beeper/self-host`](https://github.com/beeper/self-host) | ⭐1.1k | 📦 | Learn how to self-host Beeper |
 | [`louisgrasset/touitomamout`](https://github.com/louisgrasset/touitomamout) | ⭐250 | 📦 | Touitomamout is an easy way to synchronize your Twitter's tweets 🦤 to Mastodon 🦣 and Bluesky post ☁️ (also ... |
-
-</details>
-
-<details>
-<summary><b>Android</b> &nbsp;·&nbsp; 22 ⭐ &nbsp;·&nbsp; <i>Debloaters, ReVanced/Magisk patches, FOSS apps and rooting utilities for Android.</i></summary>
-
-| Repo | Stars | Status | Description |
-| --- | --- | --- | --- |
-| [`Genymobile/scrcpy`](https://github.com/Genymobile/scrcpy) | ⭐156.3k | 🔥 | Display and control your Android device |
-| [`topjohnwu/Magisk`](https://github.com/topjohnwu/Magisk) | ⭐64.4k | 🔥 | The Magic Mask for Android |
-| [`Gathin23/cleanyourtv`](https://github.com/Gathin23/cleanyourtv) | ⭐62.3k | 🔥 | Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. |
-| [`yuliskov/SmartTube`](https://github.com/yuliskov/SmartTube) | ⭐36.8k | 🔥 | Browse media content with your own rules on Android TV |
-| [`beemdevelopment/Aegis`](https://github.com/beemdevelopment/Aegis) | ⭐13.7k | 🔥 | A free, secure and open source app for Android to manage your 2-step verification tokens. |
-| [`breezy-weather/breezy-weather`](https://github.com/breezy-weather/breezy-weather) | ⭐12.2k | 🔥 | A feature-rich weather app with good visualizations and more than 50 sources. |
-| [`offa/android-foss`](https://github.com/offa/android-foss) | ⭐11.8k | 🔥 | A list of Free and Open Source Software (FOSS) for Android – saving Freedom and Privacy. |
-| [`MorpheApp/morphe-manager`](https://github.com/MorpheApp/morphe-manager) | ⭐11.1k | 🔥 | Morphe app patcher for Android |
-| [`Universal-Debloater-Alliance/universal-android-debloater-next-generation`](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) | ⭐10.5k | 🔥 | Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, t... |
-| [`crimera/piko`](https://github.com/crimera/piko) | ⭐6.2k | 🔥 | morphe patches for twitter and instagram |
-| [`MorpheApp/morphe-patches`](https://github.com/MorpheApp/morphe-patches) | ⭐5.3k | 🔥 | Morphe Patches |
-| [`bryanroscoe/shield_optimizer`](https://github.com/bryanroscoe/shield_optimizer) | ⭐1.9k | 🔥 | _(no description)_ |
-| [`Arcticons-Team/Arcticons`](https://github.com/Arcticons-Team/Arcticons) | ⭐1.6k | 🔥 | A monotone line-based icon pack for android |
-| [`nvbangg/awesome-morphe`](https://github.com/nvbangg/awesome-morphe) | ⭐544 | 🔥 | Explore all Morphe resources, patch bundles and community projects. |
-| [`ReVanced/revanced-manager`](https://github.com/ReVanced/revanced-manager) | ⭐30.3k |  | 💊 Application to use ReVanced on Android |
-| [`AbdurazaaqMohammed/AntiSplit-M`](https://github.com/AbdurazaaqMohammed/AntiSplit-M) | ⭐5.0k |  | App to AntiSplit (merge) split APKs (APKS/XAPK/APKM) to regular .APK file on Android |
-| [`corentin-c/SpotifyAutoPatcher`](https://github.com/corentin-c/SpotifyAutoPatcher) | ⭐628 |  | The easiest way to patch Spotify and Youtube Music, without the need to download APKs ! |
-| [`baltoche/futo-keyboard-lm-fr`](https://github.com/baltoche/futo-keyboard-lm-fr) | ⭐3 |  | French transformer language model for FUTO Keyboard (fr): 36M LLaMA matching the official ml4 spec, trained... |
-| [`0x192/universal-android-debloater`](https://github.com/0x192/universal-android-debloater) | ⭐20.5k | 💤 | Cross-platform GUI written in Rust using ADB to debloat non-rooted android devices. Improve your privacy, t... |
-| [`BaltiApps/Pixelify-Google-Photos`](https://github.com/BaltiApps/Pixelify-Google-Photos) | ⭐1.6k | 💤 | Pixelify GPhotos |
-| [`ayush5harma/PixelFeatureDrops`](https://github.com/ayush5harma/PixelFeatureDrops) | ⭐347 | 💤 | Magisk Module for Pixel Feature Drops that adds the system files for the same and spoof using the latest de... |
-| [`Team-xManager/xManager`](https://github.com/Team-xManager/xManager) | ⭐12.1k | 📦 | Ad-Free, New Features & Freedom |
 
 </details>
 
